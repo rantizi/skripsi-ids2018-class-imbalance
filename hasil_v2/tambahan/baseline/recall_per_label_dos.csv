@@ -1,0 +1,19 @@
+skenario,model,kondisi,label,jumlah_uji,tp,fn,recall,fp,run_id
+DoS,Logistic Regression,netral,DoS attacks-GoldenEye,12365,12365.0,0.0,1.0,,82ca892c9808
+DoS,Logistic Regression,netral,DoS attacks-Slowloris,3029,2979.0,50.0,0.9834929019478376,,82ca892c9808
+DoS,Logistic Regression,netral,Benign,223050,,,,213.0,82ca892c9808
+DoS,Logistic Regression,balanced,DoS attacks-GoldenEye,12365,12365.0,0.0,1.0,,82ca892c9808
+DoS,Logistic Regression,balanced,DoS attacks-Slowloris,3029,3019.0,10.0,0.9966985803895675,,82ca892c9808
+DoS,Logistic Regression,balanced,Benign,223050,,,,464.0,82ca892c9808
+DoS,Decision Tree,netral,DoS attacks-GoldenEye,12365,12364.0,1.0,0.9999191265669227,,82ca892c9808
+DoS,Decision Tree,netral,DoS attacks-Slowloris,3029,3016.0,13.0,0.9957081545064378,,82ca892c9808
+DoS,Decision Tree,netral,Benign,223050,,,,20.0,82ca892c9808
+DoS,Decision Tree,balanced,DoS attacks-GoldenEye,12365,12365.0,0.0,1.0,,82ca892c9808
+DoS,Decision Tree,balanced,DoS attacks-Slowloris,3029,3020.0,9.0,0.9970287223506108,,82ca892c9808
+DoS,Decision Tree,balanced,Benign,223050,,,,23.0,82ca892c9808
+DoS,Random Forest,netral,DoS attacks-GoldenEye,12365,12365.0,0.0,1.0,,82ca892c9808
+DoS,Random Forest,netral,DoS attacks-Slowloris,3029,3018.0,11.0,0.9963684384285243,,82ca892c9808
+DoS,Random Forest,netral,Benign,223050,,,,18.0,82ca892c9808
+DoS,Random Forest,balanced,DoS attacks-GoldenEye,12365,12365.0,0.0,1.0,,82ca892c9808
+DoS,Random Forest,balanced,DoS attacks-Slowloris,3029,3024.0,5.0,0.9983492901947838,,82ca892c9808
+DoS,Random Forest,balanced,Benign,223050,,,,21.0,82ca892c9808

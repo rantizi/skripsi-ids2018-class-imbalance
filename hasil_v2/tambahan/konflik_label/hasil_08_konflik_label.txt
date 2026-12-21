@@ -1,0 +1,157 @@
+======================================================================
+BARIS DENGAN FITUR SAMA TETAPI LABEL BERBEDA
+======================================================================
+Tidak ada model yang dilatih dan tidak ada baris dataset yang dihapus.
+
+Waktu mulai    : 21-12-2026 23:16:31
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id DoS         : 82ca892c9808 (cocok dengan eksperimen utama)
+run_id Infiltration: e94877fb6ec6 (cocok dengan eksperimen utama)
+
+Artefak DoS: urutan baris cocok dengan split tersimpan
+DoS: 20 kelompok contoh disimpan
+DoS, nilai_asli: selesai dalam 4.74 detik
+DoS, float32: selesai dalam 5.45 detik
+Artefak Infiltration: urutan baris cocok dengan split tersimpan
+Infiltration: 20 kelompok contoh disimpan
+Infiltration, nilai_asli: selesai dalam 2.59 detik
+Infiltration, float32: selesai dalam 2.28 detik
+
+======================================================================
+1. KELOMPOK BARIS DENGAN FITUR SAMA (SELURUH DATA)
+======================================================================
+    skenario      versi jumlah_baris vektor_berbeda benturan_hash kelompok_lebih_dari_satu_label kelompok_normal_dan_serangan
+         DoS nilai_asli      794.812        794.763             0                             49                           49
+         DoS    float32      794.812        794.057             0                             49                           49
+Infiltration nilai_asli      456.873        448.686             0                          8.187                        8.187
+Infiltration    float32      456.873        303.128             0                         45.835                       45.835
+
+DoS, nilai_asli: kelompok yang memuat label sama lebih dari satu kali = 0
+DoS, float32: kelompok yang memuat label sama lebih dari satu kali = 666
+Infiltration, nilai_asli: kelompok yang memuat label sama lebih dari satu kali = 0
+Infiltration, float32: kelompok yang memuat label sama lebih dari satu kali = 107.909
+Pada nilai asli jumlah tersebut seharusnya nol, karena dataset sudah bebas dari
+duplikasi baris beserta labelnya.
+
+======================================================================
+2. BARIS YANG TERLIBAT PER LABEL ASLI (SELURUH DATA)
+======================================================================
+    skenario      versi                 label jumlah_baris punya_kembaran_label_lain  porsi punya_kembaran_kelas_lawan
+         DoS nilai_asli                Benign      743.498                        49 0,0001                         49
+         DoS nilai_asli DoS attacks-GoldenEye       41.406                         0 0,0000                          0
+         DoS nilai_asli DoS attacks-Slowloris        9.908                        49 0,0049                         49
+         DoS nilai_asli      seluruh serangan       51.314                        49 0,0010                         49
+         DoS    float32                Benign      743.498                        49 0,0001                         49
+         DoS    float32 DoS attacks-GoldenEye       41.406                         0 0,0000                          0
+         DoS    float32 DoS attacks-Slowloris        9.908                        49 0,0049                         49
+         DoS    float32      seluruh serangan       51.314                        49 0,0010                         49
+Infiltration nilai_asli                Benign      400.424                     8.187 0,0204                      8.187
+Infiltration nilai_asli         Infilteration       56.449                     8.187 0,1450                      8.187
+Infiltration nilai_asli      seluruh serangan       56.449                     8.187 0,1450                      8.187
+Infiltration    float32                Benign      400.424                    52.631 0,1314                     52.631
+Infiltration    float32         Infilteration       56.449                    45.835 0,8120                     45.835
+Infiltration    float32      seluruh serangan       56.449                    45.835 0,8120                     45.835
+
+======================================================================
+3. DIBANDINGKAN DENGAN KESALAHAN DECISION TREE PADA DATA LATIH
+======================================================================
+    skenario      versi                      butir eksperimen_utama baris_punya_kembaran selisih_kembaran kesalahan_tak_terhindarkan selisih_tak_terhindarkan
+         DoS nilai_asli   DT netral, FN data latih               26                   26                0                         26                        0
+         DoS nilai_asli   DT netral, FP data latih                0                   26              -26                          0                        0
+         DoS nilai_asli DT balanced, FP data latih               26                   26                0                         26                        0
+         DoS nilai_asli DT balanced, FN data latih                0                   26              -26                          0                        0
+         DoS    float32   DT netral, FN data latih               26                   26                0                         26                        0
+         DoS    float32   DT netral, FP data latih                0                   26              -26                          0                        0
+         DoS    float32 DT balanced, FP data latih               26                   26                0                         26                        0
+         DoS    float32 DT balanced, FN data latih                0                   26              -26                          0                        0
+Infiltration nilai_asli   DT netral, FN data latih           23.504                4.067           19.437                      4.067                   19.437
+Infiltration nilai_asli   DT netral, FP data latih                0                4.067           -4.067                          0                        0
+Infiltration nilai_asli DT balanced, FP data latih           25.812                4.067           21.745                      4.067                   21.745
+Infiltration nilai_asli DT balanced, FN data latih                0                4.067           -4.067                          0                        0
+Infiltration    float32   DT netral, FN data latih           23.504               23.486               18                     23.486                       18
+Infiltration    float32   DT netral, FP data latih                0               25.794          -25.794                          0                        0
+Infiltration    float32 DT balanced, FP data latih           25.812               25.794               18                     25.794                       18
+Infiltration    float32 DT balanced, FN data latih                0               23.486          -23.486                          0                        0
+
+baris_punya_kembaran       : baris kelas itu pada data latih yang vektornya juga
+                             ada pada kelas lawan di data latih
+kesalahan_tak_terhindarkan : kesalahan pohon yang sudah memisahkan seluruh vektor
+                             berbeda, dihitung langsung dari isi kelompok
+
+DoS, nilai_asli, DT netral, FN data latih: sama persis dengan kesalahan tak terhindarkan
+DoS, nilai_asli, DT netral, FP data latih: sama persis dengan kesalahan tak terhindarkan
+DoS, nilai_asli, DT balanced, FP data latih: sama persis dengan kesalahan tak terhindarkan
+DoS, nilai_asli, DT balanced, FN data latih: sama persis dengan kesalahan tak terhindarkan
+DoS, float32, DT netral, FN data latih: sama persis dengan kesalahan tak terhindarkan
+DoS, float32, DT netral, FP data latih: sama persis dengan kesalahan tak terhindarkan
+DoS, float32, DT balanced, FP data latih: sama persis dengan kesalahan tak terhindarkan
+DoS, float32, DT balanced, FN data latih: sama persis dengan kesalahan tak terhindarkan
+Infiltration, nilai_asli, DT netral, FN data latih: TIDAK sama dengan kesalahan tak terhindarkan, selisih 19.437 baris
+Infiltration, nilai_asli, DT netral, FP data latih: sama persis dengan kesalahan tak terhindarkan
+Infiltration, nilai_asli, DT balanced, FP data latih: TIDAK sama dengan kesalahan tak terhindarkan, selisih 21.745 baris
+Infiltration, nilai_asli, DT balanced, FN data latih: sama persis dengan kesalahan tak terhindarkan
+Infiltration, float32, DT netral, FN data latih: TIDAK sama dengan kesalahan tak terhindarkan, selisih 18 baris
+Infiltration, float32, DT netral, FP data latih: sama persis dengan kesalahan tak terhindarkan
+Infiltration, float32, DT balanced, FP data latih: TIDAK sama dengan kesalahan tak terhindarkan, selisih 18 baris
+Infiltration, float32, DT balanced, FN data latih: sama persis dengan kesalahan tak terhindarkan
+
+======================================================================
+4. DATA UJI YANG VEKTORNYA ADA DI DATA LATIH DENGAN KELAS LAWAN
+======================================================================
+    skenario      versi                 label jumlah_uji kembaran_lawan_di_data_latih  porsi
+         DoS nilai_asli                Benign    223.050                           13 0,0001
+         DoS nilai_asli DoS attacks-GoldenEye     12.365                            0 0,0000
+         DoS nilai_asli DoS attacks-Slowloris      3.029                            8 0,0026
+         DoS    float32                Benign    223.050                           13 0,0001
+         DoS    float32 DoS attacks-GoldenEye     12.365                            0 0,0000
+         DoS    float32 DoS attacks-Slowloris      3.029                            8 0,0026
+Infiltration nilai_asli                Benign    120.127                        1.741 0,0145
+Infiltration nilai_asli         Infilteration     16.935                        1.682 0,0993
+Infiltration    float32                Benign    120.127                       11.158 0,0929
+Infiltration    float32         Infilteration     16.935                        9.973 0,5889
+
+======================================================================
+5. DIAGNOSTIK: METRIK TANPA BARIS KEMBARAN PADA DATA UJI
+======================================================================
+HANYA DIAGNOSTIK. Tabel ini memakai sebagian data uji dan tidak menggantikan
+hasil utama. Kolom berakhiran _utama adalah metrik pada seluruh data uji.
+
+    skenario      versi               model  kondisi normal_dikeluarkan serangan_dikeluarkan precision recall     f1    fpr    fnr     ap precision_utama recall_utama f1_utama fpr_utama fnr_utama ap_utama
+         DoS nilai_asli Logistic Regression   netral                 13                    8    0,9863 0,9972 0,9917 0,0010 0,0028 0,9963          0,9863       0,9968   0,9915    0,0010    0,0032   0,9962
+         DoS nilai_asli Logistic Regression balanced                 13                    8    0,9714 0,9994 0,9852 0,0020 0,0006 0,9956          0,9707       0,9994   0,9848    0,0021    0,0006   0,9956
+         DoS nilai_asli       Decision Tree   netral                 13                    8    0,9995 0,9996 0,9996 0,0000 0,0004 0,9994          0,9987       0,9991   0,9989    0,0001    0,0009   0,9980
+         DoS nilai_asli       Decision Tree balanced                 13                    8    0,9994 0,9999 0,9996 0,0000 0,0001 0,9995          0,9985       0,9994   0,9990    0,0001    0,0006   0,9982
+         DoS nilai_asli       Random Forest   netral                 13                    8    0,9997 0,9998 0,9997 0,0000 0,0002 1,0000          0,9988       0,9993   0,9991    0,0001    0,0007   0,9999
+         DoS nilai_asli       Random Forest balanced                 13                    8    0,9995 0,9999 0,9997 0,0000 0,0001 1,0000          0,9986       0,9997   0,9992    0,0001    0,0003   0,9992
+         DoS    float32 Logistic Regression   netral                 13                    8    0,9863 0,9972 0,9917 0,0010 0,0028 0,9963          0,9863       0,9968   0,9915    0,0010    0,0032   0,9962
+         DoS    float32 Logistic Regression balanced                 13                    8    0,9714 0,9994 0,9852 0,0020 0,0006 0,9956          0,9707       0,9994   0,9848    0,0021    0,0006   0,9956
+         DoS    float32       Decision Tree   netral                 13                    8    0,9995 0,9996 0,9996 0,0000 0,0004 0,9994          0,9987       0,9991   0,9989    0,0001    0,0009   0,9980
+         DoS    float32       Decision Tree balanced                 13                    8    0,9994 0,9999 0,9996 0,0000 0,0001 0,9995          0,9985       0,9994   0,9990    0,0001    0,0006   0,9982
+         DoS    float32       Random Forest   netral                 13                    8    0,9997 0,9998 0,9997 0,0000 0,0002 1,0000          0,9988       0,9993   0,9991    0,0001    0,0007   0,9999
+         DoS    float32       Random Forest balanced                 13                    8    0,9995 0,9999 0,9997 0,0000 0,0001 1,0000          0,9986       0,9997   0,9992    0,0001    0,0003   0,9992
+Infiltration nilai_asli Logistic Regression   netral              1.741                1.682       N/A 0,0000 0,0000 0,0000 1,0000 0,1271             N/A       0,0000   0,0000    0,0000    1,0000   0,1513
+Infiltration nilai_asli Logistic Regression balanced              1.741                1.682    0,1238 0,6139 0,2060 0,5600 0,3861 0,1273          0,1392       0,6491   0,2293    0,5658    0,3509   0,1515
+Infiltration nilai_asli       Decision Tree   netral              1.741                1.682    0,0935 0,0872 0,0902 0,1090 0,9128 0,1115          0,0887       0,0785   0,0833    0,1137    0,9215   0,1195
+Infiltration nilai_asli       Decision Tree balanced              1.741                1.682    0,0896 0,1173 0,1016 0,1535 0,8827 0,1110          0,0824       0,1056   0,0926    0,1658    0,8944   0,1192
+Infiltration nilai_asli       Random Forest   netral              1.741                1.682    0,0575 0,0414 0,0481 0,0873 0,9586 0,1292          0,0530       0,0373   0,0438    0,0938    0,9627   0,1306
+Infiltration nilai_asli       Random Forest balanced              1.741                1.682    0,1051 0,1406 0,1203 0,1543 0,8594 0,1240          0,0996       0,1307   0,1130    0,1666    0,8693   0,1286
+Infiltration    float32 Logistic Regression   netral             11.158                9.973       N/A 0,0000 0,0000 0,0000 1,0000 0,0623             N/A       0,0000   0,0000    0,0000    1,0000   0,1513
+Infiltration    float32 Logistic Regression balanced             11.158                9.973    0,0574 0,5201 0,1034 0,5457 0,4799 0,0635          0,1392       0,6491   0,2293    0,5658    0,3509   0,1515
+Infiltration    float32       Decision Tree   netral             11.158                9.973    0,2260 0,1910 0,2071 0,0418 0,8090 0,1016          0,0887       0,0785   0,0833    0,1137    0,9215   0,1195
+Infiltration    float32       Decision Tree balanced             11.158                9.973    0,1696 0,2570 0,2044 0,0804 0,7430 0,0978          0,0824       0,1056   0,0926    0,1658    0,8944   0,1192
+Infiltration    float32       Random Forest   netral             11.158                9.973    0,2609 0,0906 0,1345 0,0164 0,9094 0,1847          0,0530       0,0373   0,0438    0,0938    0,9627   0,1306
+Infiltration    float32       Random Forest balanced             11.158                9.973    0,1770 0,2735 0,2149 0,0813 0,7265 0,1443          0,0996       0,1307   0,1130    0,1666    0,8693   0,1286
+
+======================================================================
+SELESAI
+======================================================================
+Total waktu: 23.68 detik

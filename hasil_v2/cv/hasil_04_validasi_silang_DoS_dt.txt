@@ -1,0 +1,60 @@
+======================================================================
+VALIDASI SILANG - SKENARIO DOS - DECISION TREE
+======================================================================
+
+Waktu mulai    : 17-12-2026 21:14:54
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id         : 82ca892c9808
+SHA-256 skrip  : aa29c31903403347f533263436e86680f97cf569ccea2482d9fb937a46a9ced8
+
+--- Menyiapkan data ---
+Waktu siapkan  : 3.05 detik
+Data latih     : 556.368 baris, 77 fitur
+  kelas normal   : 520.448
+  kelas serangan : 35.920 (6,46%)
+Data uji       : 238.444 baris (tidak dipakai pada tahap ini)
+
+--- Pengaturan validasi silang ---
+Model          : Decision Tree
+Kondisi        : netral, tanpa class_weight
+Pembagian      : StratifiedKFold(5, shuffle=True, random_state=42)
+Kriteria       : f1 pada kelas positif (average precision dicatat sebagai pembanding)
+Kandidat       : {'max_depth': [None, 5, 10, 15]}
+Jumlah pelatihan yang dijalankan: 4 kandidat x 5 lipatan = 20 kali
+
+Proses ini memakan waktu. Kemajuannya tercetak di layar selama berjalan.
+
+--- Hasil validasi silang ---
+Waktu pencarian: 220.59 detik (3.7 menit)
+
+Skor F1 rata-rata untuk setiap kandidat, diurutkan dari yang terbaik:
+  1. max_depth = None             F1 = 0.9987 (simpangan baku 0.0005, rata-rata 10.2 detik per pelatihan)
+  2. max_depth = 15               F1 = 0.9987 (simpangan baku 0.0005, rata-rata 10.9 detik per pelatihan)
+  3. max_depth = 10               F1 = 0.9977 (simpangan baku 0.0005, rata-rata 10.0 detik per pelatihan)
+  4. max_depth = 5                F1 = 0.9939 (simpangan baku 0.0009, rata-rata 9.3 detik per pelatihan)
+
+Nilai pendamping setiap kandidat:
+  1. max_depth = None             AP = 0.9977, F1 latih = 0.9997, AP latih = 1.0000, peringatan konvergensi = 0
+  2. max_depth = 15               AP = 0.9976, F1 latih = 0.9997, AP latih = 1.0000, peringatan konvergensi = 0
+  3. max_depth = 10               AP = 0.9960, F1 latih = 0.9987, AP latih = 0.9987, peringatan konvergensi = 0
+  4. max_depth = 5                AP = 0.9897, F1 latih = 0.9941, AP latih = 0.9899, peringatan konvergensi = 0
+
+Hyperparameter terpilih : {'max_depth': None}
+Skor F1 terbaik         : 0.9987
+Pilihan bila memakai AP : {'max_depth': None} (sama, hanya sebagai pembanding)
+Selisih F1 dengan peringkat kedua per lipatan: +0.000139, +0.000000, +0.000000, +0.000070, +0.000070
+  rata-rata +0.000056, minimum +0.000000, maksimum +0.000139
+
+Hyperparameter terpilih disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\cv/cv_DoS_dt.json
+
+======================================================================
+Total waktu: 223.90 detik

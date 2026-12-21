@@ -1,0 +1,60 @@
+======================================================================
+VALIDASI SILANG - SKENARIO INFILTRATION - DECISION TREE
+======================================================================
+
+Waktu mulai    : 17-12-2026 21:18:38
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id         : e94877fb6ec6
+SHA-256 skrip  : aa29c31903403347f533263436e86680f97cf569ccea2482d9fb937a46a9ced8
+
+--- Menyiapkan data ---
+Waktu siapkan  : 1.32 detik
+Data latih     : 319.811 baris, 77 fitur
+  kelas normal   : 280.297
+  kelas serangan : 39.514 (12,36%)
+Data uji       : 137.062 baris (tidak dipakai pada tahap ini)
+
+--- Pengaturan validasi silang ---
+Model          : Decision Tree
+Kondisi        : netral, tanpa class_weight
+Pembagian      : StratifiedKFold(5, shuffle=True, random_state=42)
+Kriteria       : f1 pada kelas positif (average precision dicatat sebagai pembanding)
+Kandidat       : {'max_depth': [None, 5, 10, 15]}
+Jumlah pelatihan yang dijalankan: 4 kandidat x 5 lipatan = 20 kali
+
+Proses ini memakan waktu. Kemajuannya tercetak di layar selama berjalan.
+
+--- Hasil validasi silang ---
+Waktu pencarian: 414.20 detik (6.9 menit)
+
+Skor F1 rata-rata untuk setiap kandidat, diurutkan dari yang terbaik:
+  1. max_depth = None             F1 = 0.0972 (simpangan baku 0.0013, rata-rata 34.1 detik per pelatihan)
+  2. max_depth = 15               F1 = 0.0594 (simpangan baku 0.0062, rata-rata 20.5 detik per pelatihan)
+  3. max_depth = 10               F1 = 0.0344 (simpangan baku 0.0045, rata-rata 16.2 detik per pelatihan)
+  4. max_depth = 5                F1 = 0.0005 (simpangan baku 0.0003, rata-rata 9.1 detik per pelatihan)
+
+Nilai pendamping setiap kandidat:
+  1. max_depth = None             AP = 0.1207, F1 latih = 0.6798, AP latih = 0.8450, peringatan konvergensi = 0
+  2. max_depth = 15               AP = 0.1853, F1 latih = 0.1536, AP latih = 0.3398, peringatan konvergensi = 0
+  3. max_depth = 10               AP = 0.2004, F1 latih = 0.0540, AP latih = 0.2425, peringatan konvergensi = 0
+  4. max_depth = 5                AP = 0.1697, F1 latih = 0.0012, AP latih = 0.1729, peringatan konvergensi = 0
+
+Hyperparameter terpilih : {'max_depth': None}
+Skor F1 terbaik         : 0.0972
+Pilihan bila memakai AP : {'max_depth': 10} (berbeda, hanya sebagai pembanding)
+Selisih F1 dengan peringkat kedua per lipatan: +0.045341, +0.042605, +0.035954, +0.032884, +0.032139
+  rata-rata +0.037785, minimum +0.032139, maksimum +0.045341
+
+Hyperparameter terpilih disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\cv/cv_Infiltration_dt.json
+
+======================================================================
+Total waktu: 415.64 detik

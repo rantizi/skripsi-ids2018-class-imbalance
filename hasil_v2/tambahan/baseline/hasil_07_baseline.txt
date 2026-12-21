@@ -1,0 +1,72 @@
+======================================================================
+BASELINE SEDERHANA DAN RECALL PER LABEL SERANGAN
+======================================================================
+Seluruh angka dihitung pada data uji. Tidak ada model yang dilatih.
+
+Waktu mulai    : 21-12-2026 23:16:17
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id DoS         : 82ca892c9808 (cocok dengan eksperimen utama)
+run_id Infiltration: e94877fb6ec6 (cocok dengan eksperimen utama)
+Artefak DoS: urutan baris cocok dengan split tersimpan
+Artefak Infiltration: urutan baris cocok dengan split tersimpan
+
+======================================================================
+1. ATURAN SEDERHANA
+======================================================================
+    skenario          aturan precision recall     f1    fpr    fnr akurasi balanced_accuracy     tp      fp     fn      tn
+         DoS   selalu normal       N/A 0,0000 0,0000 0,0000 1,0000  0,9354            0,5000      0       0 15.394 223.050
+         DoS selalu serangan    0,0646 1,0000 0,1213 1,0000 0,0000  0,0646            0,5000 15.394 223.050      0       0
+Infiltration   selalu normal       N/A 0,0000 0,0000 0,0000 1,0000  0,8764            0,5000      0       0 16.935 120.127
+Infiltration selalu serangan    0,1236 1,0000 0,2199 1,0000 0,0000  0,1236            0,5000 16.935 120.127      0       0
+
+N/A berarti precision tidak terdefinisi karena tidak ada prediksi serangan.
+
+======================================================================
+2. AP TANPA KEMAMPUAN MEMBEDAKAN
+======================================================================
+    skenario prevalensi rata_rata  minimum maksimum
+         DoS   0,064560  0,064584 0,064020 0,065448
+Infiltration   0,123557  0,124291 0,123097 0,125609
+
+Skor acak seragam diulang dengan seed [1, 2, 3, 4, 5].
+Prevalensi adalah nilai harapan AP skor acak, bukan nilai yang selalu tepat.
+
+======================================================================
+3. RECALL PER LABEL SERANGAN ASLI (DOS)
+======================================================================
+              model  kondisi                 label jumlah_uji     tp fn recall
+Logistic Regression   netral DoS attacks-GoldenEye     12.365 12.365  0 1,0000
+Logistic Regression   netral DoS attacks-Slowloris      3.029  2.979 50 0,9835
+Logistic Regression balanced DoS attacks-GoldenEye     12.365 12.365  0 1,0000
+Logistic Regression balanced DoS attacks-Slowloris      3.029  3.019 10 0,9967
+      Decision Tree   netral DoS attacks-GoldenEye     12.365 12.364  1 0,9999
+      Decision Tree   netral DoS attacks-Slowloris      3.029  3.016 13 0,9957
+      Decision Tree balanced DoS attacks-GoldenEye     12.365 12.365  0 1,0000
+      Decision Tree balanced DoS attacks-Slowloris      3.029  3.020  9 0,9970
+      Random Forest   netral DoS attacks-GoldenEye     12.365 12.365  0 1,0000
+      Random Forest   netral DoS attacks-Slowloris      3.029  3.018 11 0,9964
+      Random Forest balanced DoS attacks-GoldenEye     12.365 12.365  0 1,0000
+      Random Forest balanced DoS attacks-Slowloris      3.029  3.024  5 0,9983
+
+Trafik normal yang ditandai sebagai serangan (sama dengan FP eksperimen utama):
+              model  kondisi jumlah_uji  fp
+Logistic Regression   netral    223.050 213
+Logistic Regression balanced    223.050 464
+      Decision Tree   netral    223.050  20
+      Decision Tree balanced    223.050  23
+      Random Forest   netral    223.050  18
+      Random Forest balanced    223.050  21
+
+======================================================================
+SELESAI
+======================================================================
+Total waktu: 6.99 detik

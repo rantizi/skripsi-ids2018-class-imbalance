@@ -1,0 +1,12 @@
+# Dependensi skrip eksperimen, dashboard, dan pembuatan gambar.
+# Versi diambil dari pip freeze pada lingkungan yang dipakai menjalankan eksperimen.
+# Python 3.13.7
+
+pandas==2.3.3
+numpy==2.2.3
+scikit-learn==1.9.0
+scipy==1.18.0
+pyarrow==22.0.0
+streamlit==1.50.0
+plotly==7.1.0
+matplotlib==3.11.2

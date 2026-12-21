@@ -1,0 +1,76 @@
+{
+  "run_id": "82ca892c9808",
+  "sha256_skrip": "a18592bf256a9fcc871d41797e542344ec62d46eab6b33bf981367658c2da43f",
+  "sha256_skrip_04": "aa29c31903403347f533263436e86680f97cf569ccea2482d9fb937a46a9ced8",
+  "skenario": "DoS",
+  "kode_model": "dt",
+  "nama_model": "Decision Tree",
+  "kondisi": "netral",
+  "class_weight": null,
+  "bobot_kelas": null,
+  "hyperparameter": {
+    "max_depth": null
+  },
+  "skor_f1_validasi_silang": 0.9987195949862185,
+  "jumlah_data_latih": 556368,
+  "jumlah_data_uji": 238444,
+  "metrik": {
+    "precision": 0.9987012987012988,
+    "precision_terdefinisi": true,
+    "recall": 0.9990905547615955,
+    "f1": 0.9988958888095083,
+    "ap": 0.9980337445354925,
+    "ap_pembanding_prevalensi": 0.06456023217191457,
+    "roc_auc": 0.9995978680532335,
+    "fpr": 8.966599417171039e-05,
+    "fnr": 0.0009094452384045733,
+    "balanced_accuracy": 0.9995004443837119,
+    "akurasi": 0.9998574088674909,
+    "ap_float32": 0.9980337445354925
+  },
+  "confusion_matrix": {
+    "true_negative": 223030,
+    "false_positive": 20,
+    "false_negative": 14,
+    "true_positive": 15380
+  },
+  "metrik_data_latih": {
+    "precision": 1.0,
+    "precision_terdefinisi": true,
+    "recall": 0.9992761692650334,
+    "f1": 0.9996379536023616,
+    "ap": 0.9999994764480301,
+    "ap_pembanding_prevalensi": 0.06456158513789434,
+    "roc_auc": 0.9999999819198084,
+    "fpr": 0.0,
+    "fnr": 0.0007238307349665924,
+    "balanced_accuracy": 0.9996380846325167,
+    "akurasi": 0.999953268340379
+  },
+  "confusion_matrix_data_latih": {
+    "true_negative": 520448,
+    "false_positive": 0,
+    "false_negative": 26,
+    "true_positive": 35894
+  },
+  "waktu_pelatihan_detik": 15.22,
+  "waktu_prediksi_detik": 0.43,
+  "waktu_evaluasi_data_latih_detik": 1.41,
+  "berkas_probabilitas": "proba_DoS_dt_netral.npy",
+  "berkas_prediksi": "prediksi_DoS_dt_netral.npy",
+  "berkas_importance": null,
+  "catatan_ap": "dihitung dengan average_precision_score pada probabilitas float64",
+  "lingkungan": [
+    "Waktu mulai    : 17-12-2026 21:52:12",
+    "Sistem operasi : Windows-11-10.0.26300-SP0",
+    "Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "Python         : 3.13.7",
+    "pandas         : 2.3.3",
+    "numpy          : 2.2.3",
+    "scikit-learn   : 1.9.0",
+    "pyarrow        : 22.0.0",
+    "streamlit      : 1.50.0",
+    "plotly         : 7.1.0",
+    "matplotlib     : 3.11.2"
+  ]
+}

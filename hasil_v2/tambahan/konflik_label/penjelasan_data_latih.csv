@@ -1,0 +1,17 @@
+skenario,versi,butir,eksperimen_utama,baris_punya_kembaran,selisih_kembaran,kesalahan_tak_terhindarkan,selisih_tak_terhindarkan,run_id
+DoS,nilai_asli,"DT netral, FN data latih",26,26,0,26,0,82ca892c9808
+DoS,nilai_asli,"DT netral, FP data latih",0,26,-26,0,0,82ca892c9808
+DoS,nilai_asli,"DT balanced, FP data latih",26,26,0,26,0,82ca892c9808
+DoS,nilai_asli,"DT balanced, FN data latih",0,26,-26,0,0,82ca892c9808
+DoS,float32,"DT netral, FN data latih",26,26,0,26,0,82ca892c9808
+DoS,float32,"DT netral, FP data latih",0,26,-26,0,0,82ca892c9808
+DoS,float32,"DT balanced, FP data latih",26,26,0,26,0,82ca892c9808
+DoS,float32,"DT balanced, FN data latih",0,26,-26,0,0,82ca892c9808
+Infiltration,nilai_asli,"DT netral, FN data latih",23504,4067,19437,4067,19437,e94877fb6ec6
+Infiltration,nilai_asli,"DT netral, FP data latih",0,4067,-4067,0,0,e94877fb6ec6
+Infiltration,nilai_asli,"DT balanced, FP data latih",25812,4067,21745,4067,21745,e94877fb6ec6
+Infiltration,nilai_asli,"DT balanced, FN data latih",0,4067,-4067,0,0,e94877fb6ec6
+Infiltration,float32,"DT netral, FN data latih",23504,23486,18,23486,18,e94877fb6ec6
+Infiltration,float32,"DT netral, FP data latih",0,25794,-25794,0,0,e94877fb6ec6
+Infiltration,float32,"DT balanced, FP data latih",25812,25794,18,25794,18,e94877fb6ec6
+Infiltration,float32,"DT balanced, FN data latih",0,23486,-23486,0,0,e94877fb6ec6

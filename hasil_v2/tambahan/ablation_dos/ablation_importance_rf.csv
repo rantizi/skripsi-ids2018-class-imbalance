@@ -1,0 +1,911 @@
+skenario,varian,kode_model,kondisi,peringkat,fitur,importance,run_id
+DoS,semua_fitur,rf,netral,1,Fwd Seg Size Min,0.2711844124533372,82ca892c9808
+DoS,semua_fitur,rf,netral,2,Init Fwd Win Bytes,0.14193955316716145,82ca892c9808
+DoS,semua_fitur,rf,netral,3,Fwd Header Length,0.041024741671445944,82ca892c9808
+DoS,semua_fitur,rf,netral,4,Flow IAT Max,0.024603880073293775,82ca892c9808
+DoS,semua_fitur,rf,netral,5,Fwd Packets/s,0.022340517342240785,82ca892c9808
+DoS,semua_fitur,rf,netral,6,Flow IAT Min,0.021711662478822634,82ca892c9808
+DoS,semua_fitur,rf,netral,7,Flow Duration,0.021029705802644648,82ca892c9808
+DoS,semua_fitur,rf,netral,8,Flow IAT Mean,0.02052270562498673,82ca892c9808
+DoS,semua_fitur,rf,netral,9,Total Backward Packets,0.02043114551049966,82ca892c9808
+DoS,semua_fitur,rf,netral,10,Bwd IAT Max,0.01899572651848146,82ca892c9808
+DoS,semua_fitur,rf,netral,11,Fwd IAT Min,0.018799242909673684,82ca892c9808
+DoS,semua_fitur,rf,netral,12,Flow Packets/s,0.01861860223730609,82ca892c9808
+DoS,semua_fitur,rf,netral,13,Fwd IAT Mean,0.01693589622675433,82ca892c9808
+DoS,semua_fitur,rf,netral,14,Subflow Bwd Packets,0.01625438585349503,82ca892c9808
+DoS,semua_fitur,rf,netral,15,Fwd IAT Max,0.016050245962341458,82ca892c9808
+DoS,semua_fitur,rf,netral,16,Bwd Header Length,0.015128577628210894,82ca892c9808
+DoS,semua_fitur,rf,netral,17,Fwd IAT Total,0.01299910091298437,82ca892c9808
+DoS,semua_fitur,rf,netral,18,Avg Packet Size,0.012729463146523795,82ca892c9808
+DoS,semua_fitur,rf,netral,19,Init Bwd Win Bytes,0.012697799868520902,82ca892c9808
+DoS,semua_fitur,rf,netral,20,Bwd IAT Mean,0.012395939169234345,82ca892c9808
+DoS,semua_fitur,rf,netral,21,Flow IAT Std,0.012025111497368705,82ca892c9808
+DoS,semua_fitur,rf,netral,22,Bwd IAT Min,0.011303196333111056,82ca892c9808
+DoS,semua_fitur,rf,netral,23,Total Fwd Packets,0.010875243606887568,82ca892c9808
+DoS,semua_fitur,rf,netral,24,Avg Bwd Segment Size,0.010855977805403445,82ca892c9808
+DoS,semua_fitur,rf,netral,25,Bwd Packets/s,0.010440461161079842,82ca892c9808
+DoS,semua_fitur,rf,netral,26,Subflow Fwd Packets,0.010294242595716015,82ca892c9808
+DoS,semua_fitur,rf,netral,27,Subflow Bwd Bytes,0.010011818106290751,82ca892c9808
+DoS,semua_fitur,rf,netral,28,ACK Flag Count,0.00932513549908397,82ca892c9808
+DoS,semua_fitur,rf,netral,29,Fwd Packet Length Mean,0.008917073229347917,82ca892c9808
+DoS,semua_fitur,rf,netral,30,Bwd Packets Length Total,0.008847466748807774,82ca892c9808
+DoS,semua_fitur,rf,netral,31,Bwd Packet Length Max,0.00856450905041499,82ca892c9808
+DoS,semua_fitur,rf,netral,32,Flow Bytes/s,0.008193954140961562,82ca892c9808
+DoS,semua_fitur,rf,netral,33,Packet Length Std,0.007651403342744157,82ca892c9808
+DoS,semua_fitur,rf,netral,34,Packet Length Max,0.007554971344564356,82ca892c9808
+DoS,semua_fitur,rf,netral,35,Bwd IAT Std,0.006968795518454358,82ca892c9808
+DoS,semua_fitur,rf,netral,36,Bwd Packet Length Std,0.006948277379756823,82ca892c9808
+DoS,semua_fitur,rf,netral,37,Fwd Act Data Packets,0.00675195821967292,82ca892c9808
+DoS,semua_fitur,rf,netral,38,Fwd Packet Length Std,0.006595803329844814,82ca892c9808
+DoS,semua_fitur,rf,netral,39,Packet Length Mean,0.006447923106392303,82ca892c9808
+DoS,semua_fitur,rf,netral,40,Fwd Packet Length Max,0.006234514135929845,82ca892c9808
+DoS,semua_fitur,rf,netral,41,Fwd IAT Std,0.006212301299392166,82ca892c9808
+DoS,semua_fitur,rf,netral,42,Idle Min,0.00583494598612498,82ca892c9808
+DoS,semua_fitur,rf,netral,43,Fwd Packets Length Total,0.005506806767010907,82ca892c9808
+DoS,semua_fitur,rf,netral,44,Avg Fwd Segment Size,0.005474982697435298,82ca892c9808
+DoS,semua_fitur,rf,netral,45,Bwd Packet Length Mean,0.00546973157817735,82ca892c9808
+DoS,semua_fitur,rf,netral,46,Active Mean,0.0054444215682177164,82ca892c9808
+DoS,semua_fitur,rf,netral,47,Idle Mean,0.004940487095734117,82ca892c9808
+DoS,semua_fitur,rf,netral,48,Active Min,0.00405293430862716,82ca892c9808
+DoS,semua_fitur,rf,netral,49,Bwd IAT Total,0.0037822561133830307,82ca892c9808
+DoS,semua_fitur,rf,netral,50,Packet Length Variance,0.0035699345201238965,82ca892c9808
+DoS,semua_fitur,rf,netral,51,Idle Max,0.003554835461237516,82ca892c9808
+DoS,semua_fitur,rf,netral,52,Subflow Fwd Bytes,0.0031028536967518845,82ca892c9808
+DoS,semua_fitur,rf,netral,53,Active Max,0.0030055149302763186,82ca892c9808
+DoS,semua_fitur,rf,netral,54,PSH Flag Count,0.00238182778243346,82ca892c9808
+DoS,semua_fitur,rf,netral,55,Protocol,0.0013708661898589759,82ca892c9808
+DoS,semua_fitur,rf,netral,56,Idle Std,0.0013260065029786683,82ca892c9808
+DoS,semua_fitur,rf,netral,57,Down/Up Ratio,0.0007119483003201533,82ca892c9808
+DoS,semua_fitur,rf,netral,58,Active Std,0.0006971452387329671,82ca892c9808
+DoS,semua_fitur,rf,netral,59,Packet Length Min,0.000619420494694111,82ca892c9808
+DoS,semua_fitur,rf,netral,60,Fwd PSH Flags,0.0004503092964441749,82ca892c9808
+DoS,semua_fitur,rf,netral,61,Bwd Packet Length Min,0.00041010235497128476,82ca892c9808
+DoS,semua_fitur,rf,netral,62,URG Flag Count,0.00038562423962151636,82ca892c9808
+DoS,semua_fitur,rf,netral,63,Fwd Packet Length Min,0.00023647062665001716,82ca892c9808
+DoS,semua_fitur,rf,netral,64,FIN Flag Count,0.00012913158682129324,82ca892c9808
+DoS,semua_fitur,rf,netral,65,SYN Flag Count,9.224025666523583e-05,82ca892c9808
+DoS,semua_fitur,rf,netral,66,ECE Flag Count,2.6507157027531717e-05,82ca892c9808
+DoS,semua_fitur,rf,netral,67,RST Flag Count,9.25324049602922e-06,82ca892c9808
+DoS,semua_fitur,rf,netral,68,Bwd URG Flags,0.0,82ca892c9808
+DoS,semua_fitur,rf,netral,69,Bwd PSH Flags,0.0,82ca892c9808
+DoS,semua_fitur,rf,netral,70,Fwd URG Flags,0.0,82ca892c9808
+DoS,semua_fitur,rf,netral,71,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,semua_fitur,rf,netral,72,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,semua_fitur,rf,netral,73,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,semua_fitur,rf,netral,74,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,semua_fitur,rf,netral,75,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,semua_fitur,rf,netral,76,CWE Flag Count,0.0,82ca892c9808
+DoS,semua_fitur,rf,netral,77,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,semua_fitur,rf,balanced,1,Fwd Seg Size Min,0.22968618799861665,82ca892c9808
+DoS,semua_fitur,rf,balanced,2,Init Fwd Win Bytes,0.07547771269093938,82ca892c9808
+DoS,semua_fitur,rf,balanced,3,Fwd Header Length,0.0516747305880072,82ca892c9808
+DoS,semua_fitur,rf,balanced,4,Flow IAT Max,0.049283214590196175,82ca892c9808
+DoS,semua_fitur,rf,balanced,5,Flow Packets/s,0.04444015640374101,82ca892c9808
+DoS,semua_fitur,rf,balanced,6,Flow IAT Mean,0.04295278655639183,82ca892c9808
+DoS,semua_fitur,rf,balanced,7,Fwd Packets/s,0.03796002745772887,82ca892c9808
+DoS,semua_fitur,rf,balanced,8,Bwd Packets/s,0.03548319125076764,82ca892c9808
+DoS,semua_fitur,rf,balanced,9,Subflow Bwd Packets,0.029557287810219147,82ca892c9808
+DoS,semua_fitur,rf,balanced,10,Flow Bytes/s,0.024805850553362947,82ca892c9808
+DoS,semua_fitur,rf,balanced,11,Total Backward Packets,0.024633397424086254,82ca892c9808
+DoS,semua_fitur,rf,balanced,12,Fwd IAT Min,0.023481280251021003,82ca892c9808
+DoS,semua_fitur,rf,balanced,13,Bwd Packet Length Max,0.020876969281405828,82ca892c9808
+DoS,semua_fitur,rf,balanced,14,Bwd Header Length,0.018774775379485187,82ca892c9808
+DoS,semua_fitur,rf,balanced,15,Fwd IAT Mean,0.017311419486721172,82ca892c9808
+DoS,semua_fitur,rf,balanced,16,Fwd IAT Max,0.016534708663359966,82ca892c9808
+DoS,semua_fitur,rf,balanced,17,Flow Duration,0.016246073587978745,82ca892c9808
+DoS,semua_fitur,rf,balanced,18,Packet Length Max,0.01549030848388811,82ca892c9808
+DoS,semua_fitur,rf,balanced,19,Flow IAT Min,0.014838488224070906,82ca892c9808
+DoS,semua_fitur,rf,balanced,20,Fwd IAT Total,0.014264480114700981,82ca892c9808
+DoS,semua_fitur,rf,balanced,21,Init Bwd Win Bytes,0.013979699283900688,82ca892c9808
+DoS,semua_fitur,rf,balanced,22,Bwd Packets Length Total,0.01393848292155269,82ca892c9808
+DoS,semua_fitur,rf,balanced,23,Subflow Bwd Bytes,0.013551540226377478,82ca892c9808
+DoS,semua_fitur,rf,balanced,24,Fwd Packet Length Max,0.013134631688914622,82ca892c9808
+DoS,semua_fitur,rf,balanced,25,Total Fwd Packets,0.009579455334204616,82ca892c9808
+DoS,semua_fitur,rf,balanced,26,Avg Bwd Segment Size,0.007673042205506019,82ca892c9808
+DoS,semua_fitur,rf,balanced,27,Packet Length Variance,0.007172533712941831,82ca892c9808
+DoS,semua_fitur,rf,balanced,28,Flow IAT Std,0.007058066269344753,82ca892c9808
+DoS,semua_fitur,rf,balanced,29,Packet Length Std,0.0068558927211197366,82ca892c9808
+DoS,semua_fitur,rf,balanced,30,Subflow Fwd Packets,0.006776101810789695,82ca892c9808
+DoS,semua_fitur,rf,balanced,31,Protocol,0.006519729952362458,82ca892c9808
+DoS,semua_fitur,rf,balanced,32,Fwd Packet Length Std,0.0062461610684748205,82ca892c9808
+DoS,semua_fitur,rf,balanced,33,Bwd Packet Length Mean,0.00598281170034206,82ca892c9808
+DoS,semua_fitur,rf,balanced,34,Packet Length Mean,0.0055716696866213895,82ca892c9808
+DoS,semua_fitur,rf,balanced,35,Avg Fwd Segment Size,0.004929458278143858,82ca892c9808
+DoS,semua_fitur,rf,balanced,36,Bwd IAT Mean,0.004875383768969316,82ca892c9808
+DoS,semua_fitur,rf,balanced,37,Bwd Packet Length Min,0.004804475348444586,82ca892c9808
+DoS,semua_fitur,rf,balanced,38,Fwd Packets Length Total,0.004757741806253231,82ca892c9808
+DoS,semua_fitur,rf,balanced,39,Fwd Packet Length Mean,0.004618291501263585,82ca892c9808
+DoS,semua_fitur,rf,balanced,40,Bwd Packet Length Std,0.004412929110908349,82ca892c9808
+DoS,semua_fitur,rf,balanced,41,Packet Length Min,0.004176519875710917,82ca892c9808
+DoS,semua_fitur,rf,balanced,42,Bwd IAT Min,0.004015896206471245,82ca892c9808
+DoS,semua_fitur,rf,balanced,43,Bwd IAT Max,0.003947293386072679,82ca892c9808
+DoS,semua_fitur,rf,balanced,44,ACK Flag Count,0.0036077111105698233,82ca892c9808
+DoS,semua_fitur,rf,balanced,45,Avg Packet Size,0.0028687664272312057,82ca892c9808
+DoS,semua_fitur,rf,balanced,46,Subflow Fwd Bytes,0.002823697887295572,82ca892c9808
+DoS,semua_fitur,rf,balanced,47,Fwd Act Data Packets,0.002687257045183913,82ca892c9808
+DoS,semua_fitur,rf,balanced,48,Bwd IAT Total,0.002422725812403704,82ca892c9808
+DoS,semua_fitur,rf,balanced,49,Fwd Packet Length Min,0.0022520786582449865,82ca892c9808
+DoS,semua_fitur,rf,balanced,50,Fwd IAT Std,0.002249324456126759,82ca892c9808
+DoS,semua_fitur,rf,balanced,51,Active Mean,0.0017269811602417175,82ca892c9808
+DoS,semua_fitur,rf,balanced,52,Active Max,0.0015659961565510526,82ca892c9808
+DoS,semua_fitur,rf,balanced,53,Active Min,0.0015316514210527363,82ca892c9808
+DoS,semua_fitur,rf,balanced,54,Bwd IAT Std,0.0014269404221024335,82ca892c9808
+DoS,semua_fitur,rf,balanced,55,Idle Mean,0.0011739284509435504,82ca892c9808
+DoS,semua_fitur,rf,balanced,56,PSH Flag Count,0.0009048244190467379,82ca892c9808
+DoS,semua_fitur,rf,balanced,57,Down/Up Ratio,0.0007420594818444956,82ca892c9808
+DoS,semua_fitur,rf,balanced,58,Idle Max,0.000612214686061361,82ca892c9808
+DoS,semua_fitur,rf,balanced,59,FIN Flag Count,0.0005396648156038294,82ca892c9808
+DoS,semua_fitur,rf,balanced,60,Idle Min,0.000523696512032545,82ca892c9808
+DoS,semua_fitur,rf,balanced,61,Idle Std,0.0004803863502561112,82ca892c9808
+DoS,semua_fitur,rf,balanced,62,Active Std,0.0004497137817100976,82ca892c9808
+DoS,semua_fitur,rf,balanced,63,SYN Flag Count,0.000411816581063412,82ca892c9808
+DoS,semua_fitur,rf,balanced,64,URG Flag Count,0.00030780321520941295,82ca892c9808
+DoS,semua_fitur,rf,balanced,65,Fwd PSH Flags,0.00021281033340953735,82ca892c9808
+DoS,semua_fitur,rf,balanced,66,ECE Flag Count,9.709172044746984e-05,82ca892c9808
+DoS,semua_fitur,rf,balanced,67,RST Flag Count,3.0004433987992607e-05,82ca892c9808
+DoS,semua_fitur,rf,balanced,68,Bwd URG Flags,0.0,82ca892c9808
+DoS,semua_fitur,rf,balanced,69,Bwd PSH Flags,0.0,82ca892c9808
+DoS,semua_fitur,rf,balanced,70,Fwd URG Flags,0.0,82ca892c9808
+DoS,semua_fitur,rf,balanced,71,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,semua_fitur,rf,balanced,72,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,semua_fitur,rf,balanced,73,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,semua_fitur,rf,balanced,74,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,semua_fitur,rf,balanced,75,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,semua_fitur,rf,balanced,76,CWE Flag Count,0.0,82ca892c9808
+DoS,semua_fitur,rf,balanced,77,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,1,Init Fwd Win Bytes,0.15988754949336922,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,2,Fwd Header Length,0.055862105561134405,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,3,Fwd Packets/s,0.03643294261957277,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,4,Flow Duration,0.033927390477679814,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,5,Flow IAT Min,0.030519927462575695,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,6,Flow Packets/s,0.028718320540039102,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,7,Flow IAT Max,0.028716059864628163,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,8,Flow IAT Mean,0.027892473139509884,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,9,Total Backward Packets,0.027789026626187555,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,10,Bwd Header Length,0.027115612767427386,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,11,Fwd IAT Mean,0.024002254900470858,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,12,Flow IAT Std,0.023090831673143217,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,13,Subflow Bwd Packets,0.023052473453168902,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,14,Bwd IAT Max,0.021479695243740025,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,15,Fwd IAT Total,0.02124687559648219,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,16,Fwd IAT Min,0.019450971241620513,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,17,Total Fwd Packets,0.018939226427392476,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,18,Bwd IAT Min,0.01615381490984044,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,19,Bwd Packets/s,0.015905082754117488,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,20,Bwd Packets Length Total,0.0156908448475582,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,21,Avg Packet Size,0.015586511936060166,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,22,Packet Length Max,0.015013534040769957,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,23,Bwd IAT Mean,0.01451082301078403,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,24,Bwd Packet Length Std,0.01376998319966898,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,25,Avg Bwd Segment Size,0.013358378286915726,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,26,Fwd IAT Max,0.013122455935614556,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,27,Flow Bytes/s,0.012556905601850962,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,28,Bwd Packet Length Max,0.012118476736915415,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,29,Subflow Bwd Bytes,0.012082538436292244,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,30,Bwd IAT Std,0.011974603119579368,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,31,ACK Flag Count,0.011928864579041033,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,32,Bwd Packet Length Mean,0.011757940308400109,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,33,Active Mean,0.011498056555889927,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,34,Subflow Fwd Packets,0.010475659906317237,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,35,Fwd Packet Length Std,0.010312341905848186,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,36,Init Bwd Win Bytes,0.010100786666740484,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,37,Fwd Packets Length Total,0.010055032448891603,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,38,Packet Length Std,0.01001703630929204,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,39,Fwd Packet Length Mean,0.009997632166894144,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,40,Fwd Packet Length Max,0.009890235442917329,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,41,Packet Length Mean,0.009434514027644487,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,42,Fwd IAT Std,0.009373772825069049,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,43,Packet Length Variance,0.009345849715095979,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,44,Avg Fwd Segment Size,0.009209851338704673,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,45,Fwd Act Data Packets,0.009009540893087375,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,46,Active Max,0.008797026465992674,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,47,Idle Mean,0.0074157278255720695,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,48,Bwd IAT Total,0.007135947695836675,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,49,Idle Min,0.00582817653353029,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,50,Idle Max,0.005002641647052447,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,51,Subflow Fwd Bytes,0.004408864680815,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,52,PSH Flag Count,0.0042452849712951235,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,53,Active Min,0.0039023586999843243,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,54,Idle Std,0.0024664550507992994,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,55,Protocol,0.002042977693323481,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,56,Fwd Packet Length Min,0.0015028247923973297,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,57,Down/Up Ratio,0.0011768430064500377,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,58,URG Flag Count,0.0009750774304912317,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,59,Packet Length Min,0.0007830017373745097,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,60,Active Std,0.0006951235628975602,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,61,Fwd PSH Flags,0.0004235702408391382,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,62,SYN Flag Count,0.0004043610667379948,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,63,Bwd Packet Length Min,0.0001820574636254961,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,64,FIN Flag Count,0.00011938205647328856,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,65,RST Flag Count,6.35694968841593e-05,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,66,ECE Flag Count,5.392288768452426e-05,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,67,Fwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,68,Bwd PSH Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,69,Bwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,70,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,71,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,72,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,73,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,74,CWE Flag Count,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,75,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,netral,76,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,1,Init Fwd Win Bytes,0.1025570856352813,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,2,Fwd Header Length,0.06843591035402678,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,3,Flow IAT Mean,0.06484951641780792,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,4,Fwd Packets/s,0.06231758925758493,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,5,Flow IAT Max,0.046090695631859385,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,6,Flow Packets/s,0.04455067590097903,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,7,Bwd Packets/s,0.03995785869945798,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,8,Subflow Bwd Packets,0.03993822725326659,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,9,Total Backward Packets,0.03722956915627099,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,10,Flow Duration,0.03261716936141112,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,11,Bwd Packets Length Total,0.03215654479490354,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,12,Fwd IAT Min,0.028264308096133863,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,13,Fwd IAT Mean,0.024180441351870686,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,14,Bwd Header Length,0.022204290196088293,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,15,Bwd Packet Length Max,0.02032943020082264,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,16,Flow Bytes/s,0.020144944515527348,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,17,Flow IAT Min,0.019420521134352244,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,18,Packet Length Max,0.017977073757377737,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,19,Fwd IAT Max,0.016823557919266877,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,20,Fwd IAT Total,0.016294852195624064,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,21,Subflow Fwd Packets,0.01485832409015145,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,22,Subflow Bwd Bytes,0.01435814400622538,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,23,Init Bwd Win Bytes,0.013382489766504673,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,24,Avg Packet Size,0.012513843672243835,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,25,Fwd Packet Length Max,0.010947540630688528,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,26,Bwd Packet Length Mean,0.010475911838127086,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,27,Packet Length Mean,0.010463733869814397,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,28,Avg Bwd Segment Size,0.01021067179809033,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,29,Total Fwd Packets,0.009963474485059574,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,30,ACK Flag Count,0.008255986852163664,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,31,Subflow Fwd Bytes,0.008122287348448266,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,32,Bwd Packet Length Std,0.008094711253069639,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,33,Protocol,0.007896182647866887,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,34,Packet Length Std,0.007359719645388237,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,35,Fwd Act Data Packets,0.006845950628917134,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,36,Packet Length Variance,0.006682563832294247,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,37,Bwd Packet Length Min,0.005761418122252917,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,38,Bwd IAT Std,0.005646551672421566,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,39,Fwd Packet Length Std,0.0055997239418645785,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,40,Bwd IAT Min,0.005523151033651141,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,41,Avg Fwd Segment Size,0.005312282593001462,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,42,Fwd Packets Length Total,0.005208274847031599,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,43,Flow IAT Std,0.004584598117445154,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,44,Fwd IAT Std,0.004434985399405247,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,45,Packet Length Min,0.0042813110085020735,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,46,Fwd Packet Length Mean,0.004207509228111921,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,47,Bwd IAT Max,0.003979562896502684,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,48,Bwd IAT Total,0.003903114499265931,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,49,Fwd Packet Length Min,0.0036788324445975427,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,50,Bwd IAT Mean,0.00326801278664433,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,51,Active Max,0.0025506016422223586,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,52,Idle Min,0.0022965552598012764,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,53,Active Min,0.0022905250237994974,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,54,Idle Mean,0.001834769247125804,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,55,Idle Std,0.001718798913993285,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,56,Active Mean,0.0016804546056910874,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,57,Idle Max,0.001342926151627796,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,58,PSH Flag Count,0.0010843111085038406,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,59,Down/Up Ratio,0.0008120521934120845,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,60,FIN Flag Count,0.0005460366614156454,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,61,Fwd PSH Flags,0.0005069714022375672,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,62,URG Flag Count,0.000368857437100827,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,63,SYN Flag Count,0.00023032285014558518,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,64,Active Std,0.00021053261517495745,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,65,ECE Flag Count,0.00020846331866157354,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,66,RST Flag Count,0.00015669478342208355,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,67,Fwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,68,Bwd PSH Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,69,Bwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,70,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,71,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,72,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,73,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,74,CWE Flag Count,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,75,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_fwd_seg_size_min,rf,balanced,76,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,1,Fwd Seg Size Min,0.327605237857487,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,2,Fwd Header Length,0.03782101378339052,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,3,Fwd Packets/s,0.03126091994934916,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,4,Flow IAT Max,0.02636916074933634,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,5,Flow IAT Mean,0.025426150018722896,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,6,Flow Duration,0.024211842023431067,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,7,Fwd IAT Mean,0.023630053512889496,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,8,Subflow Bwd Packets,0.020563573324462632,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,9,Flow IAT Min,0.02044634888858948,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,10,Fwd IAT Total,0.02027393518602455,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,11,Flow Packets/s,0.02026004972719904,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,12,Total Backward Packets,0.018332674251690613,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,13,Bwd Packet Length Std,0.017312959732483636,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,14,Bwd IAT Min,0.017135767688332706,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,15,Bwd IAT Max,0.016666385621382413,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,16,Bwd Packets Length Total,0.016462463921695487,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,17,Bwd Header Length,0.015048375178617882,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,18,Packet Length Max,0.014985585095808744,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,19,Bwd IAT Mean,0.0148733100894518,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,20,Flow IAT Std,0.014468455231573757,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,21,Bwd Packet Length Max,0.014117129403332875,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,22,Fwd IAT Min,0.01408064893440101,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,23,Bwd Packets/s,0.013735539191407251,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,24,Fwd IAT Max,0.013578551678992724,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,25,Packet Length Mean,0.012696936416617913,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,26,Subflow Bwd Bytes,0.012641217009932018,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,27,Avg Packet Size,0.012204212022107351,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,28,Packet Length Std,0.010733160863836246,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,29,Init Bwd Win Bytes,0.010509583808634355,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,30,Flow Bytes/s,0.01026697480726556,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,31,Subflow Fwd Packets,0.01009580572594323,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,32,Fwd Act Data Packets,0.009881303865770732,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,33,Avg Fwd Segment Size,0.00972269767696127,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,34,Total Fwd Packets,0.009706629083269617,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,35,Fwd Packet Length Max,0.009427788412137844,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,36,Fwd Packet Length Mean,0.00825565006322573,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,37,Bwd IAT Std,0.007963314048421809,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,38,Fwd Packet Length Std,0.007405690250572948,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,39,Idle Min,0.00738719660917747,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,40,Fwd IAT Std,0.007216999947994032,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,41,Bwd Packet Length Mean,0.00698915557159228,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,42,Fwd Packets Length Total,0.006711570116912776,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,43,Active Min,0.006557320989049167,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,44,Avg Bwd Segment Size,0.006552175113062902,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,45,Packet Length Variance,0.006218690753204149,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,46,Active Mean,0.006021942377605217,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,47,Active Max,0.004618764665908377,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,48,Bwd IAT Total,0.004007197768792022,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,49,ACK Flag Count,0.003546053087939888,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,50,Idle Max,0.0029562703555425754,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,51,Subflow Fwd Bytes,0.002279400072913566,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,52,Idle Mean,0.002168238826297215,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,53,Down/Up Ratio,0.000982395746701876,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,54,PSH Flag Count,0.0009714499802471428,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,55,Protocol,0.0007290061604528716,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,56,Idle Std,0.0006552555984783626,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,57,Active Std,0.0005731074971172132,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,58,URG Flag Count,0.0005272001032451761,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,59,Fwd Packet Length Min,0.0005154251319865501,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,60,Fwd PSH Flags,0.0004066156835442705,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,61,Packet Length Min,0.0003200215227999115,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,62,SYN Flag Count,0.00028083029559863653,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,63,Bwd Packet Length Min,0.00026628547619014044,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,64,FIN Flag Count,0.00021464048894983143,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,65,ECE Flag Count,8.101338878789121e-05,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,66,RST Flag Count,6.86815751588336e-05,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,67,Fwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,68,Bwd PSH Flags,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,69,Bwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,70,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,71,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,72,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,73,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,74,CWE Flag Count,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,75,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,netral,76,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,1,Fwd Seg Size Min,0.2897689817594721,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,2,Fwd Packets/s,0.05780555443969243,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,3,Flow IAT Mean,0.05759052578961975,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,4,Fwd Header Length,0.05656429513603491,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,5,Flow Packets/s,0.04142041308549786,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,6,Flow IAT Max,0.037785953479604194,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,7,Flow Duration,0.030266593454913657,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,8,Bwd Packets Length Total,0.027743250007096817,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,9,Total Backward Packets,0.027273668229878426,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,10,Bwd Packets/s,0.02629414065211251,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,11,Subflow Bwd Packets,0.024399582142493634,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,12,Bwd Packet Length Max,0.021845750742746153,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,13,Flow Bytes/s,0.02014911152771863,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,14,Bwd Header Length,0.019704980502245336,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,15,Fwd IAT Mean,0.01945611795657994,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,16,Packet Length Max,0.01765620452356609,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,17,Subflow Bwd Bytes,0.017435389256363724,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,18,Fwd IAT Min,0.013495068093538445,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,19,Init Bwd Win Bytes,0.012655908907690418,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,20,Fwd IAT Max,0.012565204658543026,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,21,Fwd IAT Total,0.011204927907744045,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,22,Packet Length Std,0.009741672479642229,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,23,Flow IAT Min,0.009619396864877141,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,24,Subflow Fwd Packets,0.008918138544385206,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,25,Fwd Packet Length Max,0.008788647253523052,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,26,Bwd Packet Length Mean,0.00826792657116908,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,27,Avg Bwd Segment Size,0.007697459578369484,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,28,Avg Packet Size,0.006506448187666619,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,29,Total Fwd Packets,0.0059451642795502425,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,30,Packet Length Mean,0.005344202390670585,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,31,Packet Length Variance,0.005181559590801735,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,32,Bwd Packet Length Std,0.005149965468814319,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,33,Fwd Act Data Packets,0.005045460797441427,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,34,Fwd Packet Length Std,0.004967957890045422,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,35,Protocol,0.004773417201960786,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,36,Bwd Packet Length Min,0.00438527229049311,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,37,Bwd IAT Std,0.0043798738968376235,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,38,Packet Length Min,0.004273477916705168,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,39,Fwd Packet Length Min,0.004244420689911137,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,40,Bwd IAT Max,0.004130908831102113,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,41,Fwd Packets Length Total,0.003891785678510954,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,42,Bwd IAT Total,0.003414305463056784,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,43,Bwd IAT Mean,0.003379923716341549,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,44,Bwd IAT Min,0.003049250909165456,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,45,Fwd Packet Length Mean,0.003010041682502486,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,46,Avg Fwd Segment Size,0.002685932238087147,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,47,Flow IAT Std,0.002668735007156353,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,48,Fwd IAT Std,0.002553255075981652,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,49,Subflow Fwd Bytes,0.002373163137478989,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,50,Idle Std,0.0016509653422090095,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,51,Active Max,0.001640150395324194,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,52,ACK Flag Count,0.0014828478485818814,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,53,Active Min,0.0014644818830785338,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,54,Active Mean,0.0012591955112301865,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,55,Down/Up Ratio,0.0011082595953279754,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,56,FIN Flag Count,0.0008109919157926915,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,57,PSH Flag Count,0.0007534183345265208,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,58,Idle Mean,0.0005416073877503012,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,59,Active Std,0.00042324128061729116,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,60,Idle Min,0.0004169906977895913,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,61,Idle Max,0.00029000950182820934,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,62,RST Flag Count,0.00017487985850943625,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,63,URG Flag Count,0.00017107558672384905,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,64,ECE Flag Count,0.00017080580396543947,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,65,SYN Flag Count,9.633182209019622e-05,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,66,Fwd PSH Flags,7.53613492548609e-05,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,67,Fwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,68,Bwd PSH Flags,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,69,Bwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,70,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,71,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,72,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,73,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,74,CWE Flag Count,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,75,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_init_fwd_win_bytes,rf,balanced,76,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,1,Fwd Seg Size Min,0.27990032367131534,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,2,Init Fwd Win Bytes,0.12046977843979871,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,3,Flow Duration,0.02883300975526429,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,4,Flow IAT Max,0.028621902636940123,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,5,Fwd Packets/s,0.028230943759972725,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,6,Flow IAT Min,0.02700508491706533,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,7,Total Backward Packets,0.02505216519806829,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,8,Fwd IAT Mean,0.022479960296814025,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,9,Flow Packets/s,0.021129659540998304,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,10,Flow IAT Mean,0.01908646112797956,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,11,Fwd IAT Total,0.01810079857089254,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,12,Bwd Header Length,0.01470562005219957,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,13,Bwd IAT Max,0.01467301220535955,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,14,Bwd Packet Length Std,0.014496726783175212,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,15,Fwd IAT Min,0.014446096812836914,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,16,Fwd IAT Max,0.013816867272110263,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,17,Subflow Bwd Packets,0.01293217826178675,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,18,Bwd IAT Min,0.012898456984389548,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,19,Subflow Bwd Bytes,0.012371591100895401,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,20,Bwd Packets/s,0.01231025503798292,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,21,Packet Length Variance,0.012294335060442287,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,22,Flow IAT Std,0.011508835338465811,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,23,Bwd Packets Length Total,0.010791076355244573,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,24,Bwd IAT Mean,0.010620122892156525,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,25,Avg Fwd Segment Size,0.010303783387928861,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,26,Total Fwd Packets,0.010040993348159983,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,27,Packet Length Mean,0.009251305266859876,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,28,Bwd Packet Length Max,0.008891524408790789,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,29,Packet Length Max,0.00871909676667508,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,30,Avg Packet Size,0.008713994385877792,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,31,Bwd Packet Length Mean,0.008478399925990896,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,32,Bwd IAT Std,0.008444222238873717,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,33,Init Bwd Win Bytes,0.008336503356612577,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,34,Subflow Fwd Packets,0.008147732362125596,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,35,Fwd Packet Length Std,0.008134329381973946,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,36,ACK Flag Count,0.008096186335447855,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,37,Flow Bytes/s,0.007878499906871023,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,38,Packet Length Std,0.007789747066845724,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,39,Avg Bwd Segment Size,0.0077833545976654485,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,40,Fwd Packet Length Max,0.0077176525319783695,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,41,Fwd Packet Length Mean,0.007499785122323264,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,42,Fwd Act Data Packets,0.00686149566626058,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,43,Idle Mean,0.006088821115431774,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,44,Idle Max,0.006085237471492346,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,45,Bwd IAT Total,0.0060157625893063815,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,46,Active Max,0.005710938899371608,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,47,Fwd IAT Std,0.005660663016826697,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,48,Idle Min,0.0053343620244980915,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,49,Active Mean,0.004932250799787278,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,50,Fwd Packets Length Total,0.004893706454807381,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,51,Subflow Fwd Bytes,0.004064601198996632,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,52,PSH Flag Count,0.0025323747168025292,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,53,Active Min,0.002430572307647636,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,54,Protocol,0.002362909238545594,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,55,Idle Std,0.0015787002906748496,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,56,Active Std,0.0008829197358376675,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,57,Down/Up Ratio,0.0008411165590335078,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,58,URG Flag Count,0.0007293852304665664,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,59,Fwd Packet Length Min,0.0006319351761138673,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,60,Packet Length Min,0.0004351420761916825,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,61,Fwd PSH Flags,0.00034237790280385017,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,62,RST Flag Count,0.00020040167485428198,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,63,SYN Flag Count,0.00018510016745743323,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,64,FIN Flag Count,9.616306083366403e-05,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,65,Bwd Packet Length Min,8.617899086722421e-05,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,66,ECE Flag Count,1.4511171935416238e-05,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,67,Fwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,68,Bwd PSH Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,69,Bwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,70,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,71,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,72,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,73,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,74,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,75,CWE Flag Count,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,netral,76,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,1,Fwd Seg Size Min,0.2369890534564611,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,2,Init Fwd Win Bytes,0.07292237069581145,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,3,Flow IAT Mean,0.05806384270928786,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,4,Fwd Packets/s,0.0473564686175323,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,5,Flow Packets/s,0.04426335974446259,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,6,Flow IAT Max,0.0397866647009133,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,7,Bwd Packets/s,0.038215643044917404,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,8,Total Backward Packets,0.03563136016019784,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,9,Subflow Bwd Packets,0.02919191961492948,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,10,Flow Duration,0.02560601781992082,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,11,Fwd IAT Min,0.021047505985845427,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,12,Bwd Packets Length Total,0.02100964028077366,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,13,Flow Bytes/s,0.01980457023496944,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,14,Bwd Header Length,0.019723812174804754,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,15,Fwd IAT Mean,0.018465372698940507,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,16,Fwd IAT Total,0.01764226979092164,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,17,Packet Length Max,0.016247781989964016,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,18,Flow IAT Min,0.015451584772545272,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,19,Bwd Packet Length Max,0.014808615964233246,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,20,Init Bwd Win Bytes,0.014635761739974907,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,21,Fwd IAT Max,0.013247081995190558,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,22,Subflow Bwd Bytes,0.012431313559842484,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,23,Fwd Packet Length Max,0.010978319490068935,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,24,Packet Length Std,0.008719986959377231,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,25,Protocol,0.008410876703774427,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,26,Avg Packet Size,0.007951783550299935,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,27,Total Fwd Packets,0.006667109259301663,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,28,Subflow Fwd Bytes,0.006448270637645664,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,29,Subflow Fwd Packets,0.006234890364233284,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,30,Bwd IAT Mean,0.006204542993471291,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,31,Packet Length Mean,0.006128115677169964,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,32,Fwd Packets Length Total,0.00603057753292843,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,33,Avg Fwd Segment Size,0.006009272619505876,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,34,Fwd Packet Length Mean,0.005844405151498524,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,35,Bwd IAT Min,0.0057231650553202975,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,36,Flow IAT Std,0.005448576007959654,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,37,Bwd Packet Length Std,0.005374198622976724,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,38,Packet Length Variance,0.005276293096792105,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,39,Bwd Packet Length Min,0.005205412628933983,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,40,Bwd Packet Length Mean,0.005124324633745895,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,41,Bwd IAT Total,0.005103068569295579,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,42,Avg Bwd Segment Size,0.004742590274814397,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,43,Fwd Packet Length Min,0.004441967787929281,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,44,Bwd IAT Max,0.004353633454588387,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,45,ACK Flag Count,0.004284014602723517,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,46,Fwd IAT Std,0.003855882771982497,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,47,Fwd Packet Length Std,0.0037353201833154846,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,48,Packet Length Min,0.0033587485496807405,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,49,Fwd Act Data Packets,0.002737562933813922,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,50,Bwd IAT Std,0.0018185028721352731,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,51,Idle Min,0.0017871014485428697,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,52,Active Max,0.0012920351020954803,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,53,Idle Mean,0.001286510007010136,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,54,PSH Flag Count,0.0012301358247961188,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,55,Active Mean,0.0011806867522592,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,56,Idle Max,0.0008973191976244157,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,57,Active Min,0.0008705421460368274,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,58,Idle Std,0.000645714665833386,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,59,FIN Flag Count,0.0004931565102911748,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,60,Down/Up Ratio,0.00041592376925397574,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,61,SYN Flag Count,0.00031876366774410964,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,62,URG Flag Count,0.0003179680401551062,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,63,Fwd PSH Flags,0.0001675491937321014,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,64,ECE Flag Count,0.00014541291910367705,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,65,Active Std,0.00012858076028261369,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,66,RST Flag Count,6.917525751578039e-05,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,67,Fwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,68,Bwd PSH Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,69,Bwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,70,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,71,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,72,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,73,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,74,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,75,CWE Flag Count,0.0,82ca892c9808
+DoS,tanpa_fwd_header_length,rf,balanced,76,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,1,Flow IAT Max,0.047140927001177016,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,2,Fwd Packets/s,0.04160275205436628,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,3,Flow IAT Min,0.04097940300902967,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,4,Flow IAT Mean,0.03893146259765532,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,5,Flow Duration,0.038930764102649215,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,6,Total Backward Packets,0.03757211412077679,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,7,Flow Packets/s,0.03623944406883599,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,8,Subflow Bwd Packets,0.03446862445649927,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,9,Bwd Header Length,0.03312705011631132,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,10,Fwd IAT Total,0.03041564926971684,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,11,Fwd IAT Mean,0.02691689000029155,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,12,Packet Length Max,0.026830726571985687,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,13,Fwd IAT Min,0.02564818581394363,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,14,Bwd IAT Max,0.025167555286115063,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,15,Bwd IAT Min,0.024955384329300535,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,16,Subflow Bwd Bytes,0.02400951437917178,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,17,Fwd IAT Max,0.0238704165447586,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,18,Packet Length Variance,0.02165731884212871,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,19,Fwd Act Data Packets,0.018622216953626498,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,20,Subflow Fwd Packets,0.018334445644689123,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,21,Total Fwd Packets,0.018312645797864627,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,22,Bwd Packets/s,0.016863703639208496,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,23,Avg Packet Size,0.016251519354950002,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,24,Flow IAT Std,0.01623232134821132,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,25,Bwd Packet Length Mean,0.016227618395833806,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,26,Bwd IAT Mean,0.01615477131333234,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,27,Bwd Packet Length Std,0.016085430305627847,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,28,Bwd Packets Length Total,0.015754692154371572,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,29,Bwd Packet Length Max,0.014694516926351174,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,30,Idle Mean,0.014290630042438367,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,31,Fwd Packet Length Mean,0.01386154762893773,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,32,Avg Bwd Segment Size,0.013095718598513481,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,33,Fwd Packet Length Std,0.012685766841533915,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,34,Avg Fwd Segment Size,0.012637779773289379,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,35,Packet Length Mean,0.01223822470843353,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,36,Init Bwd Win Bytes,0.012092493038186235,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,37,Flow Bytes/s,0.011785725761815842,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,38,Idle Min,0.011469259200499038,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,39,Fwd Packet Length Max,0.011120628428980152,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,40,Active Mean,0.010583740419693139,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,41,Active Max,0.009779127362760013,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,42,Subflow Fwd Bytes,0.009776136657165086,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,43,Idle Max,0.009595122430185735,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,44,Fwd Packets Length Total,0.008907356292326755,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,45,Packet Length Std,0.00828467792039131,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,46,Bwd IAT Std,0.00806210211574808,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,47,Fwd IAT Std,0.0074575699871895764,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,48,Active Min,0.006781803613901257,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,49,ACK Flag Count,0.006668813254586422,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,50,Bwd IAT Total,0.006563290543754591,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,51,Idle Std,0.004967435248477944,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,52,Protocol,0.004405563370822669,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,53,URG Flag Count,0.0022925220079560936,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,54,PSH Flag Count,0.002122159691674455,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,55,Down/Up Ratio,0.0020824065115893895,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,56,Packet Length Min,0.0009167823765590974,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,57,Fwd Packet Length Min,0.0009156600489257444,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,58,SYN Flag Count,0.0008465414476104677,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,59,Bwd Packet Length Min,0.0007504212669576887,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,60,Fwd PSH Flags,0.0002754074156685615,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,61,Active Std,0.00023061916162161404,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,62,RST Flag Count,0.00021943333071844883,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,63,FIN Flag Count,0.00019373857481554517,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,64,ECE Flag Count,4.573052749250188e-05,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,65,Bwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,66,Bwd PSH Flags,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,67,Fwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,68,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,69,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,70,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,71,CWE Flag Count,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,72,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,73,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,netral,74,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,1,Flow IAT Mean,0.08534842989473626,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,2,Flow Packets/s,0.07624627111702176,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,3,Flow IAT Max,0.06522334412955505,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,4,Fwd Packets/s,0.058542549556103135,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,5,Subflow Bwd Packets,0.05376203313746103,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,6,Total Backward Packets,0.05174006387993526,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,7,Bwd Packets/s,0.031720931548506644,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,8,Packet Length Max,0.0307903893451475,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,9,Flow Duration,0.02880892874757792,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,10,Flow IAT Min,0.027307236357381363,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,11,Bwd Header Length,0.026914126686407216,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,12,Fwd IAT Max,0.02638316344401185,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,13,Fwd IAT Min,0.02507885407111925,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,14,Bwd Packets Length Total,0.022953546094901984,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,15,Fwd IAT Total,0.02220324039493993,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,16,Fwd IAT Mean,0.02190176746363016,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,17,Subflow Bwd Bytes,0.021041651776935743,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,18,Flow Bytes/s,0.02080699027879759,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,19,Init Bwd Win Bytes,0.020374986140453112,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,20,Bwd Packet Length Max,0.019132283595981552,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,21,Subflow Fwd Packets,0.015464840133055996,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,22,Fwd Packet Length Std,0.014766146884739227,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,23,Packet Length Variance,0.013408117480626121,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,24,Bwd Packet Length Mean,0.012125185270979085,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,25,Total Fwd Packets,0.0119719212548376,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,26,Fwd Packet Length Max,0.011422129968965591,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,27,Bwd Packet Length Std,0.011365012748494887,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,28,Fwd Packet Length Mean,0.010383142364135546,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,29,Fwd Packets Length Total,0.00955874979391512,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,30,Packet Length Std,0.009447846331185906,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,31,Flow IAT Std,0.00890801282054132,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,32,Avg Packet Size,0.008689892084329546,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,33,Bwd IAT Min,0.008664371856384474,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,34,Packet Length Mean,0.008075841440871133,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,35,Bwd IAT Mean,0.007952932154642454,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,36,Avg Bwd Segment Size,0.007468819647584092,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,37,Fwd Packet Length Min,0.0074242886500367755,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,38,Protocol,0.0073796450022634566,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,39,Fwd Act Data Packets,0.007264350926756488,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,40,Subflow Fwd Bytes,0.007073333206417548,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,41,Bwd Packet Length Min,0.006790815620280222,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,42,Packet Length Min,0.006192853001281846,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,43,Bwd IAT Total,0.005922390494999195,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,44,Fwd IAT Std,0.00559735499392018,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,45,Avg Fwd Segment Size,0.005237546782765243,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,46,Bwd IAT Max,0.004876729091181039,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,47,Active Max,0.004706960351109098,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,48,Active Mean,0.004353851058743205,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,49,Idle Min,0.0033307804472324167,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,50,Active Min,0.003104394137998266,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,51,ACK Flag Count,0.0027535098520192493,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,52,Idle Max,0.0024822248024422254,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,53,Idle Std,0.002421811647187227,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,54,Idle Mean,0.0019121400217655907,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,55,URG Flag Count,0.0008000089558449107,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,56,FIN Flag Count,0.0007035397983809404,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,57,Down/Up Ratio,0.0006983562057725843,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,58,PSH Flag Count,0.0006750826495057053,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,59,Fwd PSH Flags,0.0005864116068403511,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,60,Bwd IAT Std,0.0005600357159285327,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,61,SYN Flag Count,0.0005283171965026407,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,62,Active Std,0.00028260793671882554,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,63,ECE Flag Count,0.00025108073587112574,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,64,RST Flag Count,0.00013582921434280557,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,65,Bwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,66,Bwd PSH Flags,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,67,Fwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,68,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,69,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,70,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,71,CWE Flag Count,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,72,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,73,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_ketiganya,rf,balanced,74,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,netral,1,Fwd Seg Size Min,0.30254186910871295,82ca892c9808
+DoS,tanpa_protocol,rf,netral,2,Init Fwd Win Bytes,0.12135307761791869,82ca892c9808
+DoS,tanpa_protocol,rf,netral,3,Fwd Header Length,0.03740986318243674,82ca892c9808
+DoS,tanpa_protocol,rf,netral,4,Bwd IAT Max,0.024046605585378734,82ca892c9808
+DoS,tanpa_protocol,rf,netral,5,Fwd Packets/s,0.02390057513669388,82ca892c9808
+DoS,tanpa_protocol,rf,netral,6,Flow IAT Max,0.02123974516236887,82ca892c9808
+DoS,tanpa_protocol,rf,netral,7,Flow IAT Mean,0.019867060996044683,82ca892c9808
+DoS,tanpa_protocol,rf,netral,8,Flow Duration,0.018740010082503786,82ca892c9808
+DoS,tanpa_protocol,rf,netral,9,Flow Packets/s,0.018427166215408266,82ca892c9808
+DoS,tanpa_protocol,rf,netral,10,Flow IAT Min,0.01798956468275731,82ca892c9808
+DoS,tanpa_protocol,rf,netral,11,Fwd IAT Min,0.017829756508741888,82ca892c9808
+DoS,tanpa_protocol,rf,netral,12,Bwd Header Length,0.01726187550976307,82ca892c9808
+DoS,tanpa_protocol,rf,netral,13,Fwd IAT Mean,0.01588023387142414,82ca892c9808
+DoS,tanpa_protocol,rf,netral,14,Total Backward Packets,0.01575629436393451,82ca892c9808
+DoS,tanpa_protocol,rf,netral,15,Flow IAT Std,0.015456672916320597,82ca892c9808
+DoS,tanpa_protocol,rf,netral,16,Fwd IAT Max,0.015237470541459854,82ca892c9808
+DoS,tanpa_protocol,rf,netral,17,Bwd Packets Length Total,0.015067633129138544,82ca892c9808
+DoS,tanpa_protocol,rf,netral,18,Fwd IAT Total,0.013926708807149548,82ca892c9808
+DoS,tanpa_protocol,rf,netral,19,Subflow Bwd Packets,0.01353138660436556,82ca892c9808
+DoS,tanpa_protocol,rf,netral,20,Total Fwd Packets,0.013355905627517792,82ca892c9808
+DoS,tanpa_protocol,rf,netral,21,Subflow Fwd Packets,0.012916269152896249,82ca892c9808
+DoS,tanpa_protocol,rf,netral,22,Bwd Packets/s,0.012778689376903782,82ca892c9808
+DoS,tanpa_protocol,rf,netral,23,Subflow Bwd Bytes,0.011665451748404883,82ca892c9808
+DoS,tanpa_protocol,rf,netral,24,Init Bwd Win Bytes,0.01133074491466699,82ca892c9808
+DoS,tanpa_protocol,rf,netral,25,Packet Length Max,0.010791779353062598,82ca892c9808
+DoS,tanpa_protocol,rf,netral,26,Bwd IAT Mean,0.010567036565230498,82ca892c9808
+DoS,tanpa_protocol,rf,netral,27,Bwd IAT Min,0.009474072881535973,82ca892c9808
+DoS,tanpa_protocol,rf,netral,28,Bwd Packet Length Max,0.009449223257968094,82ca892c9808
+DoS,tanpa_protocol,rf,netral,29,Bwd IAT Std,0.009150274995834921,82ca892c9808
+DoS,tanpa_protocol,rf,netral,30,Bwd Packet Length Std,0.009133175898325494,82ca892c9808
+DoS,tanpa_protocol,rf,netral,31,Fwd Packet Length Std,0.008462713315596405,82ca892c9808
+DoS,tanpa_protocol,rf,netral,32,Packet Length Mean,0.008409448336306533,82ca892c9808
+DoS,tanpa_protocol,rf,netral,33,Packet Length Variance,0.008236732746298528,82ca892c9808
+DoS,tanpa_protocol,rf,netral,34,Fwd IAT Std,0.008031626187770822,82ca892c9808
+DoS,tanpa_protocol,rf,netral,35,Avg Packet Size,0.007645306458530054,82ca892c9808
+DoS,tanpa_protocol,rf,netral,36,Flow Bytes/s,0.007034880914644415,82ca892c9808
+DoS,tanpa_protocol,rf,netral,37,Fwd Packet Length Mean,0.0068407249640620345,82ca892c9808
+DoS,tanpa_protocol,rf,netral,38,Fwd Act Data Packets,0.006695890892093909,82ca892c9808
+DoS,tanpa_protocol,rf,netral,39,Avg Fwd Segment Size,0.006571422546085829,82ca892c9808
+DoS,tanpa_protocol,rf,netral,40,Avg Bwd Segment Size,0.006566983852160547,82ca892c9808
+DoS,tanpa_protocol,rf,netral,41,ACK Flag Count,0.005821593587572822,82ca892c9808
+DoS,tanpa_protocol,rf,netral,42,Packet Length Std,0.005753217980443871,82ca892c9808
+DoS,tanpa_protocol,rf,netral,43,Fwd Packets Length Total,0.004824973069709912,82ca892c9808
+DoS,tanpa_protocol,rf,netral,44,Fwd Packet Length Max,0.004573600243609873,82ca892c9808
+DoS,tanpa_protocol,rf,netral,45,Bwd Packet Length Mean,0.004489508309350432,82ca892c9808
+DoS,tanpa_protocol,rf,netral,46,Bwd IAT Total,0.004122690947300802,82ca892c9808
+DoS,tanpa_protocol,rf,netral,47,Active Max,0.0036707607246378063,82ca892c9808
+DoS,tanpa_protocol,rf,netral,48,Idle Mean,0.0033844707605722273,82ca892c9808
+DoS,tanpa_protocol,rf,netral,49,Idle Min,0.0033563383164553744,82ca892c9808
+DoS,tanpa_protocol,rf,netral,50,Idle Max,0.0031575362685538513,82ca892c9808
+DoS,tanpa_protocol,rf,netral,51,Active Min,0.003090243498708093,82ca892c9808
+DoS,tanpa_protocol,rf,netral,52,Active Mean,0.0027195956301145317,82ca892c9808
+DoS,tanpa_protocol,rf,netral,53,Subflow Fwd Bytes,0.0024480627940925287,82ca892c9808
+DoS,tanpa_protocol,rf,netral,54,Idle Std,0.001970498076680401,82ca892c9808
+DoS,tanpa_protocol,rf,netral,55,PSH Flag Count,0.0016064708279394954,82ca892c9808
+DoS,tanpa_protocol,rf,netral,56,Down/Up Ratio,0.0007948690664267146,82ca892c9808
+DoS,tanpa_protocol,rf,netral,57,Active Std,0.0006878105981375745,82ca892c9808
+DoS,tanpa_protocol,rf,netral,58,Fwd Packet Length Min,0.0006674288001139545,82ca892c9808
+DoS,tanpa_protocol,rf,netral,59,Packet Length Min,0.0006035551540320795,82ca892c9808
+DoS,tanpa_protocol,rf,netral,60,SYN Flag Count,0.0005121452831697693,82ca892c9808
+DoS,tanpa_protocol,rf,netral,61,URG Flag Count,0.000423503624784804,82ca892c9808
+DoS,tanpa_protocol,rf,netral,62,Fwd PSH Flags,0.0002993293008338773,82ca892c9808
+DoS,tanpa_protocol,rf,netral,63,Bwd Packet Length Min,0.0001769646170199821,82ca892c9808
+DoS,tanpa_protocol,rf,netral,64,FIN Flag Count,0.00011652091677908102,82ca892c9808
+DoS,tanpa_protocol,rf,netral,65,RST Flag Count,9.805273941183443e-05,82ca892c9808
+DoS,tanpa_protocol,rf,netral,66,ECE Flag Count,5.833485513050913e-05,82ca892c9808
+DoS,tanpa_protocol,rf,netral,67,Bwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,netral,68,Bwd PSH Flags,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,netral,69,Fwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,netral,70,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,netral,71,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,netral,72,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,netral,73,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,netral,74,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,netral,75,CWE Flag Count,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,netral,76,Fwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,1,Fwd Seg Size Min,0.27882262247684253,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,2,Init Fwd Win Bytes,0.07202216605505984,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,3,Fwd Header Length,0.056500681212175066,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,4,Flow IAT Mean,0.04550289305000331,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,5,Flow Packets/s,0.04257074192897895,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,6,Fwd Packets/s,0.041431892060847846,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,7,Subflow Bwd Packets,0.033635799034162035,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,8,Bwd Packets/s,0.03343430508005097,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,9,Total Backward Packets,0.0250830529972103,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,10,Flow IAT Max,0.024359074007985437,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,11,Flow Duration,0.021315201679663626,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,12,Fwd IAT Min,0.02118158624671361,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,13,Fwd IAT Max,0.018628089325308343,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,14,Bwd Header Length,0.018034941155198384,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,15,Fwd IAT Mean,0.01784538491165172,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,16,Flow Bytes/s,0.01709425106176018,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,17,Packet Length Max,0.014715992036957812,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,18,Init Bwd Win Bytes,0.014184398927803297,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,19,Bwd Packet Length Max,0.012807483970770963,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,20,Flow IAT Min,0.012586333953699418,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,21,Bwd Packets Length Total,0.012116938645962323,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,22,Fwd IAT Total,0.011860942590788633,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,23,Fwd Packet Length Max,0.011696245325882947,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,24,Subflow Bwd Bytes,0.011604446224052625,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,25,Fwd Packet Length Min,0.008322004866459811,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,26,Total Fwd Packets,0.007620032612836769,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,27,Fwd Packet Length Std,0.006435766356079165,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,28,Bwd IAT Mean,0.006293789131935206,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,29,Flow IAT Std,0.0057548391798736675,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,30,Avg Bwd Segment Size,0.005749370615326228,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,31,Bwd Packet Length Mean,0.005566761346224827,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,32,Packet Length Variance,0.004858181340333136,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,33,Packet Length Std,0.004813013701624818,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,34,Bwd IAT Total,0.00480588280218379,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,35,Bwd Packet Length Min,0.004656338369018405,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,36,Fwd Packet Length Mean,0.004496107408509498,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,37,Subflow Fwd Packets,0.004423807099494644,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,38,Bwd Packet Length Std,0.004400427713974378,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,39,Subflow Fwd Bytes,0.00421556166803129,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,40,Fwd Act Data Packets,0.0040292770363031735,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,41,Packet Length Mean,0.003923665088208018,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,42,Fwd Packets Length Total,0.003892557059404923,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,43,Avg Packet Size,0.003674894536038732,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,44,Bwd IAT Max,0.0035879915184297132,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,45,Packet Length Min,0.003103237878325841,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,46,Fwd IAT Std,0.0029305235684910476,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,47,ACK Flag Count,0.002891772583357917,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,48,Bwd IAT Std,0.0028414242089232593,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,49,Avg Fwd Segment Size,0.002794171455619276,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,50,Active Max,0.002749553855528041,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,51,Bwd IAT Min,0.002461540555441531,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,52,Idle Min,0.0018592842080666582,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,53,Active Mean,0.0016668672994469649,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,54,Idle Std,0.0012337062940282893,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,55,Active Min,0.0010520603871531193,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,56,Idle Max,0.00081390222029255,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,57,PSH Flag Count,0.0006376185248240051,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,58,FIN Flag Count,0.0005447364497339234,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,59,Idle Mean,0.0005411650818144738,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,60,Fwd PSH Flags,0.00031663744929868933,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,61,Down/Up Ratio,0.00031647856741807317,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,62,URG Flag Count,0.00023027229777538584,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,63,ECE Flag Count,0.00019846338726978236,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,64,RST Flag Count,0.00010389468023749785,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,65,Active Std,9.106570312009086e-05,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,66,SYN Flag Count,6.58899340133314e-05,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,67,Bwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,68,Bwd PSH Flags,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,69,Fwd URG Flags,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,70,Bwd Avg Bulk Rate,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,71,Bwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,72,Bwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,73,Fwd Avg Packets/Bulk,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,74,Fwd Avg Bytes/Bulk,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,75,CWE Flag Count,0.0,82ca892c9808
+DoS,tanpa_protocol,rf,balanced,76,Fwd Avg Bulk Rate,0.0,82ca892c9808

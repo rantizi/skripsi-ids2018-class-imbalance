@@ -1,0 +1,61 @@
+======================================================================
+SKENARIO INFILTRATION - DECISION TREE - KONDISI NETRAL
+======================================================================
+
+Waktu mulai    : 17-12-2026 21:56:00
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id         : e94877fb6ec6
+SHA-256 skrip  : a18592bf256a9fcc871d41797e542344ec62d46eab6b33bf981367658c2da43f
+
+--- Konfigurasi ---
+Model              : Decision Tree
+Penanganan imbalance: tanpa penanganan
+Hyperparameter     : {'max_depth': None}
+  diambil dari hasil validasi silang, F1 = 0.0972
+Data latih         : 319.811 baris
+Data uji           : 137.062 baris (normal 120.127, serangan 16.935)
+
+--- Pelatihan ---
+Waktu pelatihan    : 43.69 detik
+Waktu prediksi     : 0.37 detik
+
+--- Metrik pada data uji ---
+Precision          : 0.0887  (8,87%)
+Recall             : 0.0785  (7,85%)
+F1-score           : 0.0833  (8,33%)
+AP                 : 0.1195
+  pembanding         : 0.1236 (proporsi kelas serangan pada data uji)
+ROC-AUC            : 0.4720
+FPR                : 0.113696  (11,37%)
+FNR                : 0.921464  (92,15%)
+Balanced accuracy  : 0.4824  (48,24%)
+Akurasi (pembanding): 0.7865  (78,65%)
+
+Confusion matrix:
+  True Negative  (normal diprediksi normal)     : 106.469
+  False Positive (normal diprediksi serangan)   : 13.658
+  False Negative (serangan diprediksi normal)   : 15.605
+  True Positive  (serangan diprediksi serangan) : 1.330
+
+--- Metrik pada data latih (pemeriksaan overfitting) ---
+Precision  : latih 1.0000, uji 0.0887, selisih +0.9113
+Recall     : latih 0.4052, uji 0.0785, selisih +0.3266
+F1-score   : latih 0.5767, uji 0.0833, selisih +0.4934
+AP         : latih 0.7822, uji 0.1195, selisih +0.6628
+
+Probabilitas prediksi disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/proba_Infiltration_dt_netral.npy
+Hasil prediksi disimpan ke       : D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/prediksi_Infiltration_dt_netral.npy
+
+Metrik disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/metrik_Infiltration_dt_netral.json
+
+======================================================================
+Total waktu: 45.39 detik

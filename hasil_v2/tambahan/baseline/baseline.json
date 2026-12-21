@@ -1,0 +1,256 @@
+{
+  "run_id": {
+    "DoS": "82ca892c9808",
+    "Infiltration": "e94877fb6ec6"
+  },
+  "sha256_skrip": "4459de196f12d754224fc7da6e5d0251ed8d21153cab4b062c62627847666e48",
+  "sha256_fungsi_tambahan": "cef4fdaa3dd9d1c4bdd0594740078b85f29dfbcdb08df3f6730af8a78130afca",
+  "baseline_sederhana": [
+    {
+      "skenario": "DoS",
+      "aturan": "selalu normal",
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "akurasi": 0.9354397678280855,
+      "balanced_accuracy": 0.5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 15394,
+      "tn": 223050
+    },
+    {
+      "skenario": "DoS",
+      "aturan": "selalu serangan",
+      "precision": 0.06456023217191457,
+      "recall": 1.0,
+      "f1": 0.1212899565864843,
+      "fpr": 1.0,
+      "fnr": 0.0,
+      "akurasi": 0.06456023217191457,
+      "balanced_accuracy": 0.5,
+      "tp": 15394,
+      "fp": 223050,
+      "fn": 0,
+      "tn": 0
+    },
+    {
+      "skenario": "Infiltration",
+      "aturan": "selalu normal",
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "akurasi": 0.8764427777210314,
+      "balanced_accuracy": 0.5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 16935,
+      "tn": 120127
+    },
+    {
+      "skenario": "Infiltration",
+      "aturan": "selalu serangan",
+      "precision": 0.12355722227896865,
+      "recall": 1.0,
+      "f1": 0.21993934946784677,
+      "fpr": 1.0,
+      "fnr": 0.0,
+      "akurasi": 0.12355722227896865,
+      "balanced_accuracy": 0.5,
+      "tp": 16935,
+      "fp": 120127,
+      "fn": 0,
+      "tn": 0
+    }
+  ],
+  "ap_skor_acak": [
+    {
+      "skenario": "DoS",
+      "prevalensi": 0.06456023217191457,
+      "rata_rata": 0.06458425403794545,
+      "minimum": 0.06401991960617147,
+      "maksimum": 0.06544789684685065
+    },
+    {
+      "skenario": "Infiltration",
+      "prevalensi": 0.12355722227896865,
+      "rata_rata": 0.12429131473574768,
+      "minimum": 0.12309680538283152,
+      "maksimum": 0.12560883757479607
+    }
+  ],
+  "recall_per_label_dos": [
+    {
+      "skenario": "DoS",
+      "model": "Logistic Regression",
+      "kondisi": "netral",
+      "label": "DoS attacks-GoldenEye",
+      "jumlah_uji": 12365,
+      "tp": 12365,
+      "fn": 0,
+      "recall": 1.0
+    },
+    {
+      "skenario": "DoS",
+      "model": "Logistic Regression",
+      "kondisi": "netral",
+      "label": "DoS attacks-Slowloris",
+      "jumlah_uji": 3029,
+      "tp": 2979,
+      "fn": 50,
+      "recall": 0.9834929019478376
+    },
+    {
+      "skenario": "DoS",
+      "model": "Logistic Regression",
+      "kondisi": "netral",
+      "label": "Benign",
+      "jumlah_uji": 223050,
+      "fp": 213
+    },
+    {
+      "skenario": "DoS",
+      "model": "Logistic Regression",
+      "kondisi": "balanced",
+      "label": "DoS attacks-GoldenEye",
+      "jumlah_uji": 12365,
+      "tp": 12365,
+      "fn": 0,
+      "recall": 1.0
+    },
+    {
+      "skenario": "DoS",
+      "model": "Logistic Regression",
+      "kondisi": "balanced",
+      "label": "DoS attacks-Slowloris",
+      "jumlah_uji": 3029,
+      "tp": 3019,
+      "fn": 10,
+      "recall": 0.9966985803895675
+    },
+    {
+      "skenario": "DoS",
+      "model": "Logistic Regression",
+      "kondisi": "balanced",
+      "label": "Benign",
+      "jumlah_uji": 223050,
+      "fp": 464
+    },
+    {
+      "skenario": "DoS",
+      "model": "Decision Tree",
+      "kondisi": "netral",
+      "label": "DoS attacks-GoldenEye",
+      "jumlah_uji": 12365,
+      "tp": 12364,
+      "fn": 1,
+      "recall": 0.9999191265669227
+    },
+    {
+      "skenario": "DoS",
+      "model": "Decision Tree",
+      "kondisi": "netral",
+      "label": "DoS attacks-Slowloris",
+      "jumlah_uji": 3029,
+      "tp": 3016,
+      "fn": 13,
+      "recall": 0.9957081545064378
+    },
+    {
+      "skenario": "DoS",
+      "model": "Decision Tree",
+      "kondisi": "netral",
+      "label": "Benign",
+      "jumlah_uji": 223050,
+      "fp": 20
+    },
+    {
+      "skenario": "DoS",
+      "model": "Decision Tree",
+      "kondisi": "balanced",
+      "label": "DoS attacks-GoldenEye",
+      "jumlah_uji": 12365,
+      "tp": 12365,
+      "fn": 0,
+      "recall": 1.0
+    },
+    {
+      "skenario": "DoS",
+      "model": "Decision Tree",
+      "kondisi": "balanced",
+      "label": "DoS attacks-Slowloris",
+      "jumlah_uji": 3029,
+      "tp": 3020,
+      "fn": 9,
+      "recall": 0.9970287223506108
+    },
+    {
+      "skenario": "DoS",
+      "model": "Decision Tree",
+      "kondisi": "balanced",
+      "label": "Benign",
+      "jumlah_uji": 223050,
+      "fp": 23
+    },
+    {
+      "skenario": "DoS",
+      "model": "Random Forest",
+      "kondisi": "netral",
+      "label": "DoS attacks-GoldenEye",
+      "jumlah_uji": 12365,
+      "tp": 12365,
+      "fn": 0,
+      "recall": 1.0
+    },
+    {
+      "skenario": "DoS",
+      "model": "Random Forest",
+      "kondisi": "netral",
+      "label": "DoS attacks-Slowloris",
+      "jumlah_uji": 3029,
+      "tp": 3018,
+      "fn": 11,
+      "recall": 0.9963684384285243
+    },
+    {
+      "skenario": "DoS",
+      "model": "Random Forest",
+      "kondisi": "netral",
+      "label": "Benign",
+      "jumlah_uji": 223050,
+      "fp": 18
+    },
+    {
+      "skenario": "DoS",
+      "model": "Random Forest",
+      "kondisi": "balanced",
+      "label": "DoS attacks-GoldenEye",
+      "jumlah_uji": 12365,
+      "tp": 12365,
+      "fn": 0,
+      "recall": 1.0
+    },
+    {
+      "skenario": "DoS",
+      "model": "Random Forest",
+      "kondisi": "balanced",
+      "label": "DoS attacks-Slowloris",
+      "jumlah_uji": 3029,
+      "tp": 3024,
+      "fn": 5,
+      "recall": 0.9983492901947838
+    },
+    {
+      "skenario": "DoS",
+      "model": "Random Forest",
+      "kondisi": "balanced",
+      "label": "Benign",
+      "jumlah_uji": 223050,
+      "fp": 21
+    }
+  ]
+}

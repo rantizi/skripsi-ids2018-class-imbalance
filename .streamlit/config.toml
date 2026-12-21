@@ -1,0 +1,17 @@
+# Pengaturan tampilan dashboard.
+#
+# Tema dibuat terang dengan latar putih agar tangkapan layar tetap terbaca jelas
+# saat dicetak. Warna utama disamakan dengan warna Logistic Regression pada
+# diagram batang. toolbarMode = "minimal" menyembunyikan tombol bawaan Streamlit
+# yang tidak berkaitan dengan hasil penelitian.
+
+[theme]
+base = "light"
+primaryColor = "#1d4ed8"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f5f7"
+textColor = "#1f2328"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"

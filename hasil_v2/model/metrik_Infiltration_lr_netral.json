@@ -1,0 +1,76 @@
+{
+  "run_id": "e94877fb6ec6",
+  "sha256_skrip": "a18592bf256a9fcc871d41797e542344ec62d46eab6b33bf981367658c2da43f",
+  "sha256_skrip_04": "aa29c31903403347f533263436e86680f97cf569ccea2482d9fb937a46a9ced8",
+  "skenario": "Infiltration",
+  "kode_model": "lr",
+  "nama_model": "Logistic Regression",
+  "kondisi": "netral",
+  "class_weight": null,
+  "bobot_kelas": null,
+  "hyperparameter": {
+    "clf__C": 0.01
+  },
+  "skor_f1_validasi_silang": 5.058808650562792e-05,
+  "jumlah_data_latih": 319811,
+  "jumlah_data_uji": 137062,
+  "metrik": {
+    "precision": 0.0,
+    "precision_terdefinisi": false,
+    "recall": 0.0,
+    "f1": 0.0,
+    "ap": 0.1512609956232221,
+    "ap_pembanding_prevalensi": 0.12355722227896865,
+    "roc_auc": 0.5628886337886636,
+    "fpr": 0.0,
+    "fnr": 1.0,
+    "balanced_accuracy": 0.5,
+    "akurasi": 0.8764427777210314,
+    "ap_float32": 0.15126073827057315
+  },
+  "confusion_matrix": {
+    "true_negative": 120127,
+    "false_positive": 0,
+    "false_negative": 16935,
+    "true_positive": 0
+  },
+  "metrik_data_latih": {
+    "precision": 0.0,
+    "precision_terdefinisi": true,
+    "recall": 0.0,
+    "f1": 0.0,
+    "ap": 0.15200584560828181,
+    "ap_pembanding_prevalensi": 0.1235542242136762,
+    "roc_auc": 0.5642792186289907,
+    "fpr": 3.56764432013186e-06,
+    "fnr": 1.0,
+    "balanced_accuracy": 0.49999821617783996,
+    "akurasi": 0.87644264893953
+  },
+  "confusion_matrix_data_latih": {
+    "true_negative": 280296,
+    "false_positive": 1,
+    "false_negative": 39514,
+    "true_positive": 0
+  },
+  "waktu_pelatihan_detik": 4.87,
+  "waktu_prediksi_detik": 0.29,
+  "waktu_evaluasi_data_latih_detik": 1.05,
+  "berkas_probabilitas": "proba_Infiltration_lr_netral.npy",
+  "berkas_prediksi": "prediksi_Infiltration_lr_netral.npy",
+  "berkas_importance": null,
+  "catatan_ap": "dihitung dengan average_precision_score pada probabilitas float64",
+  "lingkungan": [
+    "Waktu mulai    : 17-12-2026 21:55:50",
+    "Sistem operasi : Windows-11-10.0.26300-SP0",
+    "Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "Python         : 3.13.7",
+    "pandas         : 2.3.3",
+    "numpy          : 2.2.3",
+    "scikit-learn   : 1.9.0",
+    "pyarrow        : 22.0.0",
+    "streamlit      : 1.50.0",
+    "plotly         : 7.1.0",
+    "matplotlib     : 3.11.2"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "run_id": "e94877fb6ec6",
+  "sha256_skrip": "aa29c31903403347f533263436e86680f97cf569ccea2482d9fb937a46a9ced8",
+  "skenario": "Infiltration",
+  "kode_model": "rf",
+  "nama_model": "Random Forest",
+  "kondisi_validasi": "netral, tanpa class_weight",
+  "kriteria_pemilihan": "f1",
+  "jumlah_lipatan": 5,
+  "random_state": 42,
+  "jumlah_data_latih": 319811,
+  "jumlah_fitur": 77,
+  "kandidat_diuji": {
+    "n_estimators": [
+      100,
+      200
+    ]
+  },
+  "hasil_setiap_kandidat": [
+    {
+      "parameter": {
+        "n_estimators": 100
+      },
+      "peringkat": 1,
+      "peringkat_ap": 2,
+      "skor_rata_rata": 0.05336065670423362,
+      "skor_simpangan_baku": 0.0020018270703547596,
+      "ap_rata_rata": 0.13589591908705487,
+      "ap_simpangan_baku": 0.0017030362872927373,
+      "f1_latih_rata_rata": 0.7049979120709734,
+      "f1_latih_simpangan_baku": 0.0009329642251585573,
+      "ap_latih_rata_rata": 0.8927311192241885,
+      "ap_latih_simpangan_baku": 0.0007141861239830661,
+      "f1_per_lipatan": {
+        "split0": 0.0509219967595093,
+        "split1": 0.05459704010428648,
+        "split2": 0.05185474424053104,
+        "split3": 0.05289459521795956,
+        "split4": 0.056534907198881726
+      },
+      "ap_per_lipatan": {
+        "split0": 0.13335949088441296,
+        "split1": 0.1354516234059061,
+        "split2": 0.13606276711300735,
+        "split3": 0.1359092987351138,
+        "split4": 0.13869641529683413
+      },
+      "waktu_latih_rata_rata_detik": 51.895252752304074,
+      "waktu_latih_simpangan_baku_detik": 0.569284226737889,
+      "jumlah_peringatan_konvergensi": 0
+    },
+    {
+      "parameter": {
+        "n_estimators": 200
+      },
+      "peringkat": 2,
+      "peringkat_ap": 1,
+      "skor_rata_rata": 0.052061880611221835,
+      "skor_simpangan_baku": 0.0028353724189461096,
+      "ap_rata_rata": 0.13677452602680967,
+      "ap_simpangan_baku": 0.0016063550377392911,
+      "f1_latih_rata_rata": 0.6972663776695536,
+      "f1_latih_simpangan_baku": 0.001158100500502596,
+      "ap_latih_rata_rata": 0.893330535148136,
+      "ap_latih_simpangan_baku": 0.0007260110251157335,
+      "f1_per_lipatan": {
+        "split0": 0.050861869057741364,
+        "split1": 0.0537119925914493,
+        "split2": 0.049490994518402505,
+        "split3": 0.04943611926463773,
+        "split4": 0.05680842762387827
+      },
+      "ap_per_lipatan": {
+        "split0": 0.13439257841029362,
+        "split1": 0.13633375694016076,
+        "split2": 0.13696390695060842,
+        "split3": 0.136762503413961,
+        "split4": 0.13941988441902453
+      },
+      "waktu_latih_rata_rata_detik": 101.4829728603363,
+      "waktu_latih_simpangan_baku_detik": 1.7318346810997256,
+      "jumlah_peringatan_konvergensi": 0
+    }
+  ],
+  "hyperparameter_terpilih": {
+    "n_estimators": 100
+  },
+  "skor_f1_terbaik": 0.05336065670423362,
+  "pilihan_menurut_ap": {
+    "n_estimators": 200
+  },
+  "selisih_berpasangan": {
+    "kandidat_terpilih": {
+      "n_estimators": 100
+    },
+    "kandidat_peringkat_2": {
+      "n_estimators": 200
+    },
+    "selisih_f1_per_lipatan": {
+      "split0": 6.0127701767935526e-05,
+      "split1": 0.0008850475128371824,
+      "split2": 0.002363749722128536,
+      "split3": 0.0034584759533218337,
+      "split4": -0.0002735204249965442
+    },
+    "rata_rata": 0.0012987760930117886,
+    "minimum": -0.0002735204249965442,
+    "maksimum": 0.0034584759533218337
+  },
+  "waktu_pencarian_detik": 937.5943384000002,
+  "jumlah_peringatan_konvergensi": 0,
+  "max_iter_logistic_regression": null,
+  "lingkungan": [
+    "Waktu mulai    : 17-12-2026 21:51:00",
+    "Sistem operasi : Windows-11-10.0.26300-SP0",
+    "Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "Python         : 3.13.7",
+    "pandas         : 2.3.3",
+    "numpy          : 2.2.3",
+    "scikit-learn   : 1.9.0",
+    "pyarrow        : 22.0.0",
+    "streamlit      : 1.50.0",
+    "plotly         : 7.1.0",
+    "matplotlib     : 3.11.2"
+  ]
+}

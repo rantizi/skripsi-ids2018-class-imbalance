@@ -1,0 +1,15 @@
+skenario,versi,label,jumlah_baris,punya_kembaran_label_lain,porsi,punya_kembaran_kelas_lawan,run_id
+DoS,nilai_asli,Benign,743498,49,6.590468299847478e-05,49,82ca892c9808
+DoS,nilai_asli,DoS attacks-GoldenEye,41406,0,0.0,0,82ca892c9808
+DoS,nilai_asli,DoS attacks-Slowloris,9908,49,0.004945498587000404,49,82ca892c9808
+DoS,nilai_asli,seluruh serangan,51314,49,0.0009549050941263593,49,82ca892c9808
+DoS,float32,Benign,743498,49,6.590468299847478e-05,49,82ca892c9808
+DoS,float32,DoS attacks-GoldenEye,41406,0,0.0,0,82ca892c9808
+DoS,float32,DoS attacks-Slowloris,9908,49,0.004945498587000404,49,82ca892c9808
+DoS,float32,seluruh serangan,51314,49,0.0009549050941263593,49,82ca892c9808
+Infiltration,nilai_asli,Benign,400424,8187,0.020445827422931693,8187,e94877fb6ec6
+Infiltration,nilai_asli,Infilteration,56449,8187,0.1450335701252458,8187,e94877fb6ec6
+Infiltration,nilai_asli,seluruh serangan,56449,8187,0.1450335701252458,8187,e94877fb6ec6
+Infiltration,float32,Benign,400424,52631,0.13143817553393403,52631,e94877fb6ec6
+Infiltration,float32,Infilteration,56449,45835,0.811971868412195,45835,e94877fb6ec6
+Infiltration,float32,seluruh serangan,56449,45835,0.811971868412195,45835,e94877fb6ec6

@@ -1,0 +1,126 @@
+{
+  "run_id": "82ca892c9808",
+  "sha256_skrip": "aa29c31903403347f533263436e86680f97cf569ccea2482d9fb937a46a9ced8",
+  "skenario": "DoS",
+  "kode_model": "rf",
+  "nama_model": "Random Forest",
+  "kondisi_validasi": "netral, tanpa class_weight",
+  "kriteria_pemilihan": "f1",
+  "jumlah_lipatan": 5,
+  "random_state": 42,
+  "jumlah_data_latih": 556368,
+  "jumlah_fitur": 77,
+  "kandidat_diuji": {
+    "n_estimators": [
+      100,
+      200
+    ]
+  },
+  "hasil_setiap_kandidat": [
+    {
+      "parameter": {
+        "n_estimators": 200
+      },
+      "peringkat": 1,
+      "peringkat_ap": 2,
+      "skor_rata_rata": 0.9990394690734753,
+      "skor_simpangan_baku": 0.00029670826252075087,
+      "ap_rata_rata": 0.9998633188466808,
+      "ap_simpangan_baku": 8.545359198116302e-05,
+      "f1_latih_rata_rata": 0.9997076447406947,
+      "f1_latih_simpangan_baku": 4.592573170956298e-05,
+      "ap_latih_rata_rata": 0.9999998140307801,
+      "ap_latih_simpangan_baku": 5.614682555867771e-08,
+      "f1_per_lipatan": {
+        "split0": 0.9993735644184589,
+        "split1": 0.9993735644184589,
+        "split2": 0.9986778929789158,
+        "split3": 0.9990261547022816,
+        "split4": 0.9987461688492616
+      },
+      "ap_per_lipatan": {
+        "split0": 0.9999978778264323,
+        "split1": 0.9998579615919315,
+        "split2": 0.9998649782837261,
+        "split3": 0.99986792999288,
+        "split4": 0.9997278465384344
+      },
+      "waktu_latih_rata_rata_detik": 66.99481830596923,
+      "waktu_latih_simpangan_baku_detik": 0.595588071370374,
+      "jumlah_peringatan_konvergensi": 0
+    },
+    {
+      "parameter": {
+        "n_estimators": 100
+      },
+      "peringkat": 2,
+      "peringkat_ap": 1,
+      "skor_rata_rata": 0.9990256083069069,
+      "skor_simpangan_baku": 0.00029858475632882445,
+      "ap_rata_rata": 0.9998635559354743,
+      "ap_simpangan_baku": 8.51817772873756e-05,
+      "f1_latih_rata_rata": 0.9997076555222577,
+      "f1_latih_simpangan_baku": 4.5906180142354136e-05,
+      "ap_latih_rata_rata": 0.9999998116077924,
+      "ap_latih_simpangan_baku": 5.754505273538004e-08,
+      "f1_per_lipatan": {
+        "split0": 0.9993735644184589,
+        "split1": 0.9993735644184589,
+        "split2": 0.9986780769498365,
+        "split3": 0.9989566668985185,
+        "split4": 0.9987461688492616
+      },
+      "ap_per_lipatan": {
+        "split0": 0.9999982214724358,
+        "split1": 0.9998577919311995,
+        "split2": 0.999864802951251,
+        "split3": 0.9998679106463167,
+        "split4": 0.9997290526761684
+      },
+      "waktu_latih_rata_rata_detik": 38.77773699760437,
+      "waktu_latih_simpangan_baku_detik": 4.673015575548493,
+      "jumlah_peringatan_konvergensi": 0
+    }
+  ],
+  "hyperparameter_terpilih": {
+    "n_estimators": 200
+  },
+  "skor_f1_terbaik": 0.9990394690734753,
+  "pilihan_menurut_ap": {
+    "n_estimators": 100
+  },
+  "selisih_berpasangan": {
+    "kandidat_terpilih": {
+      "n_estimators": 200
+    },
+    "kandidat_peringkat_2": {
+      "n_estimators": 100
+    },
+    "selisih_f1_per_lipatan": {
+      "split0": 0.0,
+      "split1": 0.0,
+      "split2": -1.8397092060862263e-07,
+      "split3": 6.948780376314634e-05,
+      "split4": 0.0
+    },
+    "rata_rata": 1.3860766568507543e-05,
+    "minimum": -1.8397092060862263e-07,
+    "maksimum": 6.948780376314634e-05
+  },
+  "waktu_pencarian_detik": 573.6111322999996,
+  "jumlah_peringatan_konvergensi": 0,
+  "max_iter_logistic_regression": null,
+  "lingkungan": [
+    "Waktu mulai    : 17-12-2026 21:35:20",
+    "Sistem operasi : Windows-11-10.0.26300-SP0",
+    "Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "Python         : 3.13.7",
+    "pandas         : 2.3.3",
+    "numpy          : 2.2.3",
+    "scikit-learn   : 1.9.0",
+    "pyarrow        : 22.0.0",
+    "streamlit      : 1.50.0",
+    "plotly         : 7.1.0",
+    "matplotlib     : 3.11.2"
+  ]
+}

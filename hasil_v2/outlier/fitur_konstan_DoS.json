@@ -1,0 +1,16 @@
+{
+  "skenario": "DoS",
+  "jumlah_fitur_konstan": 10,
+  "fitur_konstan": {
+    "Bwd PSH Flags": 0.0,
+    "Fwd URG Flags": 0.0,
+    "Bwd URG Flags": 0.0,
+    "CWE Flag Count": 0.0,
+    "Fwd Avg Bytes/Bulk": 0.0,
+    "Fwd Avg Packets/Bulk": 0.0,
+    "Fwd Avg Bulk Rate": 0.0,
+    "Bwd Avg Bytes/Bulk": 0.0,
+    "Bwd Avg Packets/Bulk": 0.0,
+    "Bwd Avg Bulk Rate": 0.0
+  }
+}

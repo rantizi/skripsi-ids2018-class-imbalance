@@ -1,0 +1,192 @@
+{
+  "run_id": "e94877fb6ec6",
+  "sha256_skrip": "aa29c31903403347f533263436e86680f97cf569ccea2482d9fb937a46a9ced8",
+  "skenario": "Infiltration",
+  "kode_model": "dt",
+  "nama_model": "Decision Tree",
+  "kondisi_validasi": "netral, tanpa class_weight",
+  "kriteria_pemilihan": "f1",
+  "jumlah_lipatan": 5,
+  "random_state": 42,
+  "jumlah_data_latih": 319811,
+  "jumlah_fitur": 77,
+  "kandidat_diuji": {
+    "max_depth": [
+      null,
+      5,
+      10,
+      15
+    ]
+  },
+  "hasil_setiap_kandidat": [
+    {
+      "parameter": {
+        "max_depth": null
+      },
+      "peringkat": 1,
+      "peringkat_ap": 4,
+      "skor_rata_rata": 0.09721958722650173,
+      "skor_simpangan_baku": 0.00129030356331399,
+      "ap_rata_rata": 0.12073501770441804,
+      "ap_simpangan_baku": 0.00014083462573484415,
+      "f1_latih_rata_rata": 0.6798395966046856,
+      "f1_latih_simpangan_baku": 0.0015024048953877448,
+      "ap_latih_rata_rata": 0.8450440934812813,
+      "ap_latih_simpangan_baku": 0.0009700099246580546,
+      "f1_per_lipatan": {
+        "split0": 0.09551800146950772,
+        "split1": 0.09668397922493008,
+        "split2": 0.0988996242619431,
+        "split3": 0.0985384564512929,
+        "split4": 0.0964578747248349
+      },
+      "ap_per_lipatan": {
+        "split0": 0.12062284146651119,
+        "split1": 0.12065089777095368,
+        "split2": 0.12100650944804316,
+        "split3": 0.12073600316318107,
+        "split4": 0.12065883667340109
+      },
+      "waktu_latih_rata_rata_detik": 34.06120142936707,
+      "waktu_latih_simpangan_baku_detik": 0.5008054847969013,
+      "jumlah_peringatan_konvergensi": 0
+    },
+    {
+      "parameter": {
+        "max_depth": 15
+      },
+      "peringkat": 2,
+      "peringkat_ap": 2,
+      "skor_rata_rata": 0.05943484657789424,
+      "skor_simpangan_baku": 0.0061524716111225645,
+      "ap_rata_rata": 0.18529411249014194,
+      "ap_simpangan_baku": 0.002683641860272819,
+      "f1_latih_rata_rata": 0.15357545208438475,
+      "f1_latih_simpangan_baku": 0.006311587552684206,
+      "ap_latih_rata_rata": 0.339789367802068,
+      "ap_latih_simpangan_baku": 0.00430659334242048,
+      "f1_per_lipatan": {
+        "split0": 0.05017675903751853,
+        "split1": 0.05407851566919335,
+        "split2": 0.06294577153854862,
+        "split3": 0.06565430995980348,
+        "split4": 0.06431887668440721
+      },
+      "ap_per_lipatan": {
+        "split0": 0.18506979771327703,
+        "split1": 0.18185157921163084,
+        "split2": 0.18349855326791922,
+        "split3": 0.18629827586818076,
+        "split4": 0.18975235638970184
+      },
+      "waktu_latih_rata_rata_detik": 20.460031604766847,
+      "waktu_latih_simpangan_baku_detik": 1.8445952650291433,
+      "jumlah_peringatan_konvergensi": 0
+    },
+    {
+      "parameter": {
+        "max_depth": 10
+      },
+      "peringkat": 3,
+      "peringkat_ap": 1,
+      "skor_rata_rata": 0.034425522239602865,
+      "skor_simpangan_baku": 0.00453797359542454,
+      "ap_rata_rata": 0.20037785548426168,
+      "ap_simpangan_baku": 0.0030890627790836605,
+      "f1_latih_rata_rata": 0.05396906530867222,
+      "f1_latih_simpangan_baku": 0.0019432774636324345,
+      "ap_latih_rata_rata": 0.2424985926687302,
+      "ap_latih_simpangan_baku": 0.0031897199813043934,
+      "f1_per_lipatan": {
+        "split0": 0.025732140669035657,
+        "split1": 0.03454987834549878,
+        "split2": 0.03591497678964085,
+        "split3": 0.037745038353829294,
+        "split4": 0.03818557704000973
+      },
+      "ap_per_lipatan": {
+        "split0": 0.1987058839716068,
+        "split1": 0.19512818997634437,
+        "split2": 0.2018548545750495,
+        "split3": 0.2026797578854681,
+        "split4": 0.20352059101283965
+      },
+      "waktu_latih_rata_rata_detik": 16.186211347579956,
+      "waktu_latih_simpangan_baku_detik": 0.2823098328893173,
+      "jumlah_peringatan_konvergensi": 0
+    },
+    {
+      "parameter": {
+        "max_depth": 5
+      },
+      "peringkat": 4,
+      "peringkat_ap": 3,
+      "skor_rata_rata": 0.0005056699716457806,
+      "skor_simpangan_baku": 0.00031978050905817504,
+      "ap_rata_rata": 0.16968027141116424,
+      "ap_simpangan_baku": 0.002277090133204944,
+      "f1_latih_rata_rata": 0.0012382177992298587,
+      "f1_latih_simpangan_baku": 0.0009717574158135774,
+      "ap_latih_rata_rata": 0.1729250415871993,
+      "ap_latih_simpangan_baku": 0.001755107698382022,
+      "f1_per_lipatan": {
+        "split0": 0.0002527486414760521,
+        "split1": 0.00025303643724696357,
+        "split2": 0.0007579585649317837,
+        "split3": 0.00025297242600556537,
+        "split4": 0.0010116337885685382
+      },
+      "ap_per_lipatan": {
+        "split0": 0.16938318016814224,
+        "split1": 0.16614762755717266,
+        "split2": 0.16967025550706197,
+        "split3": 0.16987012995020823,
+        "split4": 0.17333016387323608
+      },
+      "waktu_latih_rata_rata_detik": 9.053350019454957,
+      "waktu_latih_simpangan_baku_detik": 0.08697639250280317,
+      "jumlah_peringatan_konvergensi": 0
+    }
+  ],
+  "hyperparameter_terpilih": {
+    "max_depth": null
+  },
+  "skor_f1_terbaik": 0.09721958722650173,
+  "pilihan_menurut_ap": {
+    "max_depth": 10
+  },
+  "selisih_berpasangan": {
+    "kandidat_terpilih": {
+      "max_depth": null
+    },
+    "kandidat_peringkat_2": {
+      "max_depth": 15
+    },
+    "selisih_f1_per_lipatan": {
+      "split0": 0.045341242431989184,
+      "split1": 0.04260546355573673,
+      "split2": 0.03595385272339448,
+      "split3": 0.03288414649148942,
+      "split4": 0.03213899804042769
+    },
+    "rata_rata": 0.0377847406486075,
+    "minimum": 0.03213899804042769,
+    "maksimum": 0.045341242431989184
+  },
+  "waktu_pencarian_detik": 414.20348980000017,
+  "jumlah_peringatan_konvergensi": 0,
+  "max_iter_logistic_regression": null,
+  "lingkungan": [
+    "Waktu mulai    : 17-12-2026 21:25:33",
+    "Sistem operasi : Windows-11-10.0.26300-SP0",
+    "Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "Python         : 3.13.7",
+    "pandas         : 2.3.3",
+    "numpy          : 2.2.3",
+    "scikit-learn   : 1.9.0",
+    "pyarrow        : 22.0.0",
+    "streamlit      : 1.50.0",
+    "plotly         : 7.1.0",
+    "matplotlib     : 3.11.2"
+  ]
+}

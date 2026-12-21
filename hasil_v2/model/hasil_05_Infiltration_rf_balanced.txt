@@ -1,0 +1,77 @@
+======================================================================
+SKENARIO INFILTRATION - RANDOM FOREST - KONDISI BALANCED
+======================================================================
+
+Waktu mulai    : 17-12-2026 21:59:02
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id         : e94877fb6ec6
+SHA-256 skrip  : a18592bf256a9fcc871d41797e542344ec62d46eab6b33bf981367658c2da43f
+
+--- Konfigurasi ---
+Model              : Random Forest
+Penanganan imbalance: class_weight = balanced
+  bobot kelas normal   : 0.570486
+  bobot kelas serangan : 4.046806
+Hyperparameter     : {'n_estimators': 100}
+  diambil dari hasil validasi silang, F1 = 0.0534
+Data latih         : 319.811 baris
+Data uji           : 137.062 baris (normal 120.127, serangan 16.935)
+
+--- Pelatihan ---
+Waktu pelatihan    : 56.64 detik
+Waktu prediksi     : 5.25 detik
+
+--- Metrik pada data uji ---
+Precision          : 0.0996  (9,96%)
+Recall             : 0.1307  (13,07%)
+F1-score           : 0.1130  (11,30%)
+AP                 : 0.1286
+  pembanding         : 0.1236 (proporsi kelas serangan pada data uji)
+ROC-AUC            : 0.5583
+FPR                : 0.166590  (16,66%)
+FNR                : 0.869324  (86,93%)
+Balanced accuracy  : 0.4820  (48,20%)
+Akurasi (pembanding): 0.7466  (74,66%)
+
+Confusion matrix:
+  True Negative  (normal diprediksi normal)     : 100.115
+  False Positive (normal diprediksi serangan)   : 20.012
+  False Negative (serangan diprediksi normal)   : 14.722
+  True Positive  (serangan diprediksi serangan) : 2.213
+
+--- Metrik pada data latih (pemeriksaan overfitting) ---
+Precision  : latih 0.5789, uji 0.0996, selisih +0.4793
+Recall     : latih 1.0000, uji 0.1307, selisih +0.8693
+F1-score   : latih 0.7333, uji 0.1130, selisih +0.6202
+AP         : latih 0.8403, uji 0.1286, selisih +0.7118
+
+Probabilitas prediksi disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/proba_Infiltration_rf_balanced.npy
+Hasil prediksi disimpan ke       : D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/prediksi_Infiltration_rf_balanced.npy
+
+--- Sepuluh fitur dengan importance tertinggi ---
+   1. Flow IAT Max                   0.067168
+   2. Flow Duration                  0.058349
+   3. Flow IAT Mean                  0.055954
+   4. Fwd Packets/s                  0.055644
+   5. Flow Packets/s                 0.055435
+   6. Flow IAT Min                   0.054036
+   7. Flow Bytes/s                   0.050722
+   8. Bwd Packets/s                  0.047921
+   9. Init Fwd Win Bytes             0.047394
+  10. Fwd IAT Max                    0.033188
+
+Peringkat seluruh fitur disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/importance_Infiltration_rf_balanced.csv
+
+Metrik disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/metrik_Infiltration_rf_balanced.json
+
+======================================================================
+Total waktu: 74.95 detik

@@ -1,0 +1,79 @@
+{
+  "run_id": "82ca892c9808",
+  "sha256_skrip": "a18592bf256a9fcc871d41797e542344ec62d46eab6b33bf981367658c2da43f",
+  "sha256_skrip_04": "aa29c31903403347f533263436e86680f97cf569ccea2482d9fb937a46a9ced8",
+  "skenario": "DoS",
+  "kode_model": "dt",
+  "nama_model": "Decision Tree",
+  "kondisi": "balanced",
+  "class_weight": "balanced",
+  "bobot_kelas": {
+    "0": 0.5345087309394982,
+    "1": 7.744543429844098
+  },
+  "hyperparameter": {
+    "max_depth": null
+  },
+  "skor_f1_validasi_silang": 0.9987195949862185,
+  "jumlah_data_latih": 556368,
+  "jumlah_data_uji": 238444,
+  "metrik": {
+    "precision": 0.9985072689511942,
+    "precision_terdefinisi": true,
+    "recall": 0.9994153566324542,
+    "f1": 0.9989611064216609,
+    "ap": 0.998220182872673,
+    "ap_pembanding_prevalensi": 0.06456023217191457,
+    "roc_auc": 0.9996650750282856,
+    "fpr": 0.00010311589329746694,
+    "fnr": 0.0005846433675457971,
+    "balanced_accuracy": 0.9996561203695784,
+    "akurasi": 0.9998657965811679,
+    "ap_float32": 0.998220182872673
+  },
+  "confusion_matrix": {
+    "true_negative": 223027,
+    "false_positive": 23,
+    "false_negative": 9,
+    "true_positive": 15385
+  },
+  "metrik_data_latih": {
+    "precision": 0.9992766928170033,
+    "precision_terdefinisi": true,
+    "recall": 1.0,
+    "f1": 0.9996382155678624,
+    "ap": 0.9999994764480301,
+    "ap_pembanding_prevalensi": 0.06456158513789434,
+    "roc_auc": 0.9999999819198084,
+    "fpr": 4.995696015740285e-05,
+    "fnr": 0.0,
+    "balanced_accuracy": 0.9999750215199212,
+    "akurasi": 0.999953268340379
+  },
+  "confusion_matrix_data_latih": {
+    "true_negative": 520422,
+    "false_positive": 26,
+    "false_negative": 0,
+    "true_positive": 35920
+  },
+  "waktu_pelatihan_detik": 19.4,
+  "waktu_prediksi_detik": 0.35,
+  "waktu_evaluasi_data_latih_detik": 1.24,
+  "berkas_probabilitas": "proba_DoS_dt_balanced.npy",
+  "berkas_prediksi": "prediksi_DoS_dt_balanced.npy",
+  "berkas_importance": null,
+  "catatan_ap": "dihitung dengan average_precision_score pada probabilitas float64",
+  "lingkungan": [
+    "Waktu mulai    : 17-12-2026 21:52:33",
+    "Sistem operasi : Windows-11-10.0.26300-SP0",
+    "Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "Python         : 3.13.7",
+    "pandas         : 2.3.3",
+    "numpy          : 2.2.3",
+    "scikit-learn   : 1.9.0",
+    "pyarrow        : 22.0.0",
+    "streamlit      : 1.50.0",
+    "plotly         : 7.1.0",
+    "matplotlib     : 3.11.2"
+  ]
+}

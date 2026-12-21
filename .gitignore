@@ -1,0 +1,26 @@
+# Dataset dan berkas biner besar. Berkas .npy dan .npz dibuat ulang dari skrip.
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+
+# Gambar hasil tidak disertakan.
+/hasil_v2/**/*.png
+
+# Hasil 25 Oktober 2026 tidak disertakan.
+/hasil/
+
+# Berkas sementara Python dan lingkungan virtual
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Berkas sementara Office, sistem, dan editor
+~$*
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

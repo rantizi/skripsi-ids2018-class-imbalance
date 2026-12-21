@@ -1,0 +1,5 @@
+skenario,versi,jumlah_baris,vektor_berbeda,benturan_hash,kelompok_lebih_dari_satu_label,kelompok_normal_dan_serangan,kelompok_label_sama_berulang,run_id
+DoS,nilai_asli,794812,794763,0,49,49,0,82ca892c9808
+DoS,float32,794812,794057,0,49,49,666,82ca892c9808
+Infiltration,nilai_asli,456873,448686,0,8187,8187,0,e94877fb6ec6
+Infiltration,float32,456873,303128,0,45835,45835,107909,e94877fb6ec6

@@ -1,0 +1,63 @@
+======================================================================
+SKENARIO INFILTRATION - DECISION TREE - KONDISI BALANCED
+======================================================================
+
+Waktu mulai    : 17-12-2026 21:56:46
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id         : e94877fb6ec6
+SHA-256 skrip  : a18592bf256a9fcc871d41797e542344ec62d46eab6b33bf981367658c2da43f
+
+--- Konfigurasi ---
+Model              : Decision Tree
+Penanganan imbalance: class_weight = balanced
+  bobot kelas normal   : 0.570486
+  bobot kelas serangan : 4.046806
+Hyperparameter     : {'max_depth': None}
+  diambil dari hasil validasi silang, F1 = 0.0972
+Data latih         : 319.811 baris
+Data uji           : 137.062 baris (normal 120.127, serangan 16.935)
+
+--- Pelatihan ---
+Waktu pelatihan    : 48.79 detik
+Waktu prediksi     : 0.36 detik
+
+--- Metrik pada data uji ---
+Precision          : 0.0824  (8,24%)
+Recall             : 0.1056  (10,56%)
+F1-score           : 0.0926  (9,26%)
+AP                 : 0.1192
+  pembanding         : 0.1236 (proporsi kelas serangan pada data uji)
+ROC-AUC            : 0.4699
+FPR                : 0.165791  (16,58%)
+FNR                : 0.894361  (89,44%)
+Balanced accuracy  : 0.4699  (46,99%)
+Akurasi (pembanding): 0.7442  (74,42%)
+
+Confusion matrix:
+  True Negative  (normal diprediksi normal)     : 100.211
+  False Positive (normal diprediksi serangan)   : 19.916
+  False Negative (serangan diprediksi normal)   : 15.146
+  True Positive  (serangan diprediksi serangan) : 1.789
+
+--- Metrik pada data latih (pemeriksaan overfitting) ---
+Precision  : latih 0.6049, uji 0.0824, selisih +0.5225
+Recall     : latih 1.0000, uji 0.1056, selisih +0.8944
+F1-score   : latih 0.7538, uji 0.0926, selisih +0.6612
+AP         : latih 0.7826, uji 0.1192, selisih +0.6635
+
+Probabilitas prediksi disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/proba_Infiltration_dt_balanced.npy
+Hasil prediksi disimpan ke       : D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/prediksi_Infiltration_dt_balanced.npy
+
+Metrik disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/metrik_Infiltration_dt_balanced.json
+
+======================================================================
+Total waktu: 50.74 detik

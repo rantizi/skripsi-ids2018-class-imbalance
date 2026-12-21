@@ -1,0 +1,79 @@
+{
+  "run_id": "e94877fb6ec6",
+  "sha256_skrip": "a18592bf256a9fcc871d41797e542344ec62d46eab6b33bf981367658c2da43f",
+  "sha256_skrip_04": "aa29c31903403347f533263436e86680f97cf569ccea2482d9fb937a46a9ced8",
+  "skenario": "Infiltration",
+  "kode_model": "dt",
+  "nama_model": "Decision Tree",
+  "kondisi": "balanced",
+  "class_weight": "balanced",
+  "bobot_kelas": {
+    "0": 0.5704859488328452,
+    "1": 4.046806195272562
+  },
+  "hyperparameter": {
+    "max_depth": null
+  },
+  "skor_f1_validasi_silang": 0.09721958722650173,
+  "jumlah_data_latih": 319811,
+  "jumlah_data_uji": 137062,
+  "metrik": {
+    "precision": 0.08242340474545036,
+    "precision_terdefinisi": true,
+    "recall": 0.10563920873929732,
+    "f1": 0.0925983436853002,
+    "ap": 0.11917029811819498,
+    "ap_pembanding_prevalensi": 0.12355722227896865,
+    "roc_auc": 0.46987486319621835,
+    "fpr": 0.16579120430877323,
+    "fnr": 0.8943607912607027,
+    "balanced_accuracy": 0.46992400221526204,
+    "akurasi": 0.7441887612905108,
+    "ap_float32": 0.1191716001457547
+  },
+  "confusion_matrix": {
+    "true_negative": 100211,
+    "false_positive": 19916,
+    "false_negative": 15146,
+    "true_positive": 1789
+  },
+  "metrik_data_latih": {
+    "precision": 0.6048740164712366,
+    "precision_terdefinisi": true,
+    "recall": 1.0,
+    "f1": 0.7537962609690958,
+    "ap": 0.782636030521203,
+    "ap_pembanding_prevalensi": 0.1235542242136762,
+    "roc_auc": 0.9748202319924454,
+    "fpr": 0.09208803519124358,
+    "fnr": 0.0,
+    "balanced_accuracy": 0.9539559824043782,
+    "akurasi": 0.9192898305561722
+  },
+  "confusion_matrix_data_latih": {
+    "true_negative": 254485,
+    "false_positive": 25812,
+    "false_negative": 0,
+    "true_positive": 39514
+  },
+  "waktu_pelatihan_detik": 48.79,
+  "waktu_prediksi_detik": 0.36,
+  "waktu_evaluasi_data_latih_detik": 1.37,
+  "berkas_probabilitas": "proba_Infiltration_dt_balanced.npy",
+  "berkas_prediksi": "prediksi_Infiltration_dt_balanced.npy",
+  "berkas_importance": null,
+  "catatan_ap": "dihitung dengan average_precision_score pada probabilitas float64",
+  "lingkungan": [
+    "Waktu mulai    : 17-12-2026 21:57:37",
+    "Sistem operasi : Windows-11-10.0.26300-SP0",
+    "Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "Python         : 3.13.7",
+    "pandas         : 2.3.3",
+    "numpy          : 2.2.3",
+    "scikit-learn   : 1.9.0",
+    "pyarrow        : 22.0.0",
+    "streamlit      : 1.50.0",
+    "plotly         : 7.1.0",
+    "matplotlib     : 3.11.2"
+  ]
+}

@@ -1,0 +1,61 @@
+======================================================================
+SKENARIO DOS - DECISION TREE - KONDISI NETRAL
+======================================================================
+
+Waktu mulai    : 17-12-2026 21:51:55
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id         : 82ca892c9808
+SHA-256 skrip  : a18592bf256a9fcc871d41797e542344ec62d46eab6b33bf981367658c2da43f
+
+--- Konfigurasi ---
+Model              : Decision Tree
+Penanganan imbalance: tanpa penanganan
+Hyperparameter     : {'max_depth': None}
+  diambil dari hasil validasi silang, F1 = 0.9987
+Data latih         : 556.368 baris
+Data uji           : 238.444 baris (normal 223.050, serangan 15.394)
+
+--- Pelatihan ---
+Waktu pelatihan    : 15.22 detik
+Waktu prediksi     : 0.43 detik
+
+--- Metrik pada data uji ---
+Precision          : 0.9987  (99,87%)
+Recall             : 0.9991  (99,91%)
+F1-score           : 0.9989  (99,89%)
+AP                 : 0.9980
+  pembanding         : 0.0646 (proporsi kelas serangan pada data uji)
+ROC-AUC            : 0.9996
+FPR                : 0.000090  (0,01%)
+FNR                : 0.000909  (0,09%)
+Balanced accuracy  : 0.9995  (99,95%)
+Akurasi (pembanding): 0.9999  (99,99%)
+
+Confusion matrix:
+  True Negative  (normal diprediksi normal)     : 223.030
+  False Positive (normal diprediksi serangan)   : 20
+  False Negative (serangan diprediksi normal)   : 14
+  True Positive  (serangan diprediksi serangan) : 15.380
+
+--- Metrik pada data latih (pemeriksaan overfitting) ---
+Precision  : latih 1.0000, uji 0.9987, selisih +0.0013
+Recall     : latih 0.9993, uji 0.9991, selisih +0.0002
+F1-score   : latih 0.9996, uji 0.9989, selisih +0.0007
+AP         : latih 1.0000, uji 0.9980, selisih +0.0020
+
+Probabilitas prediksi disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/proba_DoS_dt_netral.npy
+Hasil prediksi disimpan ke       : D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/prediksi_DoS_dt_netral.npy
+
+Metrik disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/metrik_DoS_dt_netral.json
+
+======================================================================
+Total waktu: 17.42 detik

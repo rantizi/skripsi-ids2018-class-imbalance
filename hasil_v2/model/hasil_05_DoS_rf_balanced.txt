@@ -1,0 +1,77 @@
+======================================================================
+SKENARIO DOS - RANDOM FOREST - KONDISI BALANCED
+======================================================================
+
+Waktu mulai    : 17-12-2026 21:54:11
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id         : 82ca892c9808
+SHA-256 skrip  : a18592bf256a9fcc871d41797e542344ec62d46eab6b33bf981367658c2da43f
+
+--- Konfigurasi ---
+Model              : Random Forest
+Penanganan imbalance: class_weight = balanced
+  bobot kelas normal   : 0.534509
+  bobot kelas serangan : 7.744543
+Hyperparameter     : {'n_estimators': 200}
+  diambil dari hasil validasi silang, F1 = 0.9990
+Data latih         : 556.368 baris
+Data uji           : 238.444 baris (normal 223.050, serangan 15.394)
+
+--- Pelatihan ---
+Waktu pelatihan    : 82.98 detik
+Waktu prediksi     : 1.93 detik
+
+--- Metrik pada data uji ---
+Precision          : 0.9986  (99,86%)
+Recall             : 0.9997  (99,97%)
+F1-score           : 0.9992  (99,92%)
+AP                 : 0.9992
+  pembanding         : 0.0646 (proporsi kelas serangan pada data uji)
+ROC-AUC            : 1.0000
+FPR                : 0.000094  (0,01%)
+FNR                : 0.000325  (0,03%)
+Balanced accuracy  : 0.9998  (99,98%)
+Akurasi (pembanding): 0.9999  (99,99%)
+
+Confusion matrix:
+  True Negative  (normal diprediksi normal)     : 223.029
+  False Positive (normal diprediksi serangan)   : 21
+  False Negative (serangan diprediksi normal)   : 5
+  True Positive  (serangan diprediksi serangan) : 15.389
+
+--- Metrik pada data latih (pemeriksaan overfitting) ---
+Precision  : latih 0.9989, uji 0.9986, selisih +0.0003
+Recall     : latih 1.0000, uji 0.9997, selisih +0.0003
+F1-score   : latih 0.9995, uji 0.9992, selisih +0.0003
+AP         : latih 1.0000, uji 0.9992, selisih +0.0008
+
+Probabilitas prediksi disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/proba_DoS_rf_balanced.npy
+Hasil prediksi disimpan ke       : D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/prediksi_DoS_rf_balanced.npy
+
+--- Sepuluh fitur dengan importance tertinggi ---
+   1. Fwd Seg Size Min               0.229686
+   2. Init Fwd Win Bytes             0.075478
+   3. Fwd Header Length              0.051675
+   4. Flow IAT Max                   0.049283
+   5. Flow Packets/s                 0.044440
+   6. Flow IAT Mean                  0.042953
+   7. Fwd Packets/s                  0.037960
+   8. Bwd Packets/s                  0.035483
+   9. Subflow Bwd Packets            0.029557
+  10. Flow Bytes/s                   0.024806
+
+Peringkat seluruh fitur disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/importance_DoS_rf_balanced.csv
+
+Metrik disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/metrik_DoS_rf_balanced.json
+
+======================================================================
+Total waktu: 90.29 detik

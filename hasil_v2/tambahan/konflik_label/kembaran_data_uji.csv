@@ -1,0 +1,11 @@
+skenario,versi,label,jumlah_uji,kembaran_lawan_di_data_latih,porsi,run_id
+DoS,nilai_asli,Benign,223050,13,5.828289621161175e-05,82ca892c9808
+DoS,nilai_asli,DoS attacks-GoldenEye,12365,0,0.0,82ca892c9808
+DoS,nilai_asli,DoS attacks-Slowloris,3029,8,0.002641135688345989,82ca892c9808
+DoS,float32,Benign,223050,13,5.828289621161175e-05,82ca892c9808
+DoS,float32,DoS attacks-GoldenEye,12365,0,0.0,82ca892c9808
+DoS,float32,DoS attacks-Slowloris,3029,8,0.002641135688345989,82ca892c9808
+Infiltration,nilai_asli,Benign,120127,1741,0.014492994913716317,e94877fb6ec6
+Infiltration,nilai_asli,Infilteration,16935,1682,0.09932093297903749,e94877fb6ec6
+Infiltration,float32,Benign,120127,11158,0.09288503000990618,e94877fb6ec6
+Infiltration,float32,Infilteration,16935,9973,0.5888987304399174,e94877fb6ec6

@@ -1,0 +1,63 @@
+======================================================================
+SKENARIO DOS - LOGISTIC REGRESSION - KONDISI BALANCED
+======================================================================
+
+Waktu mulai    : 17-12-2026 21:51:30
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id         : 82ca892c9808
+SHA-256 skrip  : a18592bf256a9fcc871d41797e542344ec62d46eab6b33bf981367658c2da43f
+
+--- Konfigurasi ---
+Model              : Logistic Regression
+Penanganan imbalance: class_weight = balanced
+  bobot kelas normal   : 0.534509
+  bobot kelas serangan : 7.744543
+Hyperparameter     : {'clf__C': 10}
+  diambil dari hasil validasi silang, F1 = 0.9915
+Data latih         : 556.368 baris
+Data uji           : 238.444 baris (normal 223.050, serangan 15.394)
+
+--- Pelatihan ---
+Waktu pelatihan    : 17.78 detik
+Waktu prediksi     : 0.52 detik
+
+--- Metrik pada data uji ---
+Precision          : 0.9707  (97,07%)
+Recall             : 0.9994  (99,94%)
+F1-score           : 0.9848  (98,48%)
+AP                 : 0.9956
+  pembanding         : 0.0646 (proporsi kelas serangan pada data uji)
+ROC-AUC            : 0.9998
+FPR                : 0.002080  (0,21%)
+FNR                : 0.000650  (0,06%)
+Balanced accuracy  : 0.9986  (99,86%)
+Akurasi (pembanding): 0.9980  (99,80%)
+
+Confusion matrix:
+  True Negative  (normal diprediksi normal)     : 222.586
+  False Positive (normal diprediksi serangan)   : 464
+  False Negative (serangan diprediksi normal)   : 10
+  True Positive  (serangan diprediksi serangan) : 15.384
+
+--- Metrik pada data latih (pemeriksaan overfitting) ---
+Precision  : latih 0.9709, uji 0.9707, selisih +0.0002
+Recall     : latih 0.9994, uji 0.9994, selisih +0.0001
+F1-score   : latih 0.9849, uji 0.9848, selisih +0.0001
+AP         : latih 0.9951, uji 0.9956, selisih -0.0005
+
+Probabilitas prediksi disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/proba_DoS_lr_balanced.npy
+Hasil prediksi disimpan ke       : D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/prediksi_DoS_lr_balanced.npy
+
+Metrik disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\model/metrik_DoS_lr_balanced.json
+
+======================================================================
+Total waktu: 21.16 detik

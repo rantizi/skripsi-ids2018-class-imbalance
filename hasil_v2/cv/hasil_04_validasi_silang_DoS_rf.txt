@@ -1,0 +1,56 @@
+======================================================================
+VALIDASI SILANG - SKENARIO DOS - RANDOM FOREST
+======================================================================
+
+Waktu mulai    : 17-12-2026 21:25:41
+Sistem operasi : Windows-11-10.0.26300-SP0
+Prosesor       : AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+Python         : 3.13.7
+pandas         : 2.3.3
+numpy          : 2.2.3
+scikit-learn   : 1.9.0
+pyarrow        : 22.0.0
+streamlit      : 1.50.0
+plotly         : 7.1.0
+matplotlib     : 3.11.2
+run_id         : 82ca892c9808
+SHA-256 skrip  : aa29c31903403347f533263436e86680f97cf569ccea2482d9fb937a46a9ced8
+
+--- Menyiapkan data ---
+Waktu siapkan  : 5.14 detik
+Data latih     : 556.368 baris, 77 fitur
+  kelas normal   : 520.448
+  kelas serangan : 35.920 (6,46%)
+Data uji       : 238.444 baris (tidak dipakai pada tahap ini)
+
+--- Pengaturan validasi silang ---
+Model          : Random Forest
+Kondisi        : netral, tanpa class_weight
+Pembagian      : StratifiedKFold(5, shuffle=True, random_state=42)
+Kriteria       : f1 pada kelas positif (average precision dicatat sebagai pembanding)
+Kandidat       : {'n_estimators': [100, 200]}
+Jumlah pelatihan yang dijalankan: 2 kandidat x 5 lipatan = 10 kali
+
+Proses ini memakan waktu. Kemajuannya tercetak di layar selama berjalan.
+
+--- Hasil validasi silang ---
+Waktu pencarian: 573.61 detik (9.6 menit)
+
+Skor F1 rata-rata untuk setiap kandidat, diurutkan dari yang terbaik:
+  1. n_estimators = 200           F1 = 0.9990 (simpangan baku 0.0003, rata-rata 67.0 detik per pelatihan)
+  2. n_estimators = 100           F1 = 0.9990 (simpangan baku 0.0003, rata-rata 38.8 detik per pelatihan)
+
+Nilai pendamping setiap kandidat:
+  1. n_estimators = 200           AP = 0.9999, F1 latih = 0.9997, AP latih = 1.0000, peringatan konvergensi = 0
+  2. n_estimators = 100           AP = 0.9999, F1 latih = 0.9997, AP latih = 1.0000, peringatan konvergensi = 0
+
+Hyperparameter terpilih : {'n_estimators': 200}
+Skor F1 terbaik         : 0.9990
+Pilihan bila memakai AP : {'n_estimators': 100} (berbeda, hanya sebagai pembanding)
+Selisih F1 dengan peringkat kedua per lipatan: +0.000000, +0.000000, -0.000000, +0.000069, +0.000000
+  rata-rata +0.000014, minimum -0.000000, maksimum +0.000069
+
+Hyperparameter terpilih disimpan ke: D:\Codes\Skripsi\dashboard_jaringan\hasil_v2\cv/cv_DoS_rf.json
+
+======================================================================
+Total waktu: 579.09 detik
